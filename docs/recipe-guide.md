@@ -165,8 +165,8 @@ Add it to `src/data/ingredients.json` before using it. An entry looks like this:
 
 ## 6. Spellings to reuse
 
-- **Countries**: ישראל, יוון, גאורגיה, וייטנאם, תאילנד, בינלאומי.
-- **Traditions**: אשכנזי, תימני, פרסי, יווני, גאורגי, וייטנאמי, תאילנדי.
+- **Countries**: ישראל, יוון, גאורגיה, וייטנאם, תאילנד, קולומביה, מקסיקו, הפיליפינים, קוריאה, בינלאומי.
+- **Traditions**: אשכנזי, תימני, פרסי, מרוקאי, יווני, גאורגי, וייטנאמי, תאילנדי, קולומביאני, מקסיקני, פיליפיני, קוריאני.
 - **Foreign words**: use ג' צ' ז' with a geresh (`ג'ינג'ר`, `צ'יחירתמה`). Write `-` in ranges and approximations (`כ-14`).
 - **Units**: `ק"ג`, `מ"ל` with gershayim.
 
