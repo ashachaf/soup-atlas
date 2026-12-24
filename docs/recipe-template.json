@@ -1,0 +1,41 @@
+{
+  "slug": "english-name-with-hyphens",
+  "title": "שם המרק: מה הוא",
+  "short": "שם קצר",
+  "family": "chicken-soup",
+  "alsoIn": [],
+  "scope": "local",
+  "type": "clear",
+  "country": "ישראל",
+  "tradition": "אשכנזי",
+  "flavor": { "spicy": 0, "sour": 0, "umami": 2, "herby": 1, "rich": 1, "spiced": 0 },
+  "character": ["מרכיב מבדיל", "טכניקה מבדילה"],
+  "addIns": [],
+  "diet": [],
+  "prep": 15,
+  "cook": 60,
+  "servings": 6,
+  "difficulty": "קל",
+  "summary": "צבע, מרקם וטעם במשפט אחד. משפט שני על מתי אוכלים אותו או מה מיוחד בו.",
+  "ingredients": [
+    { "id": "chicken", "qty": 1.2, "unit": "ק\"ג", "text": "עוף עם עצמות" },
+    { "id": "onion", "qty": 2, "unit": "", "text": "בצלים קלופים, שלמים" },
+    { "id": "carrot", "qty": 2, "unit": "", "text": "גזרים, חתוכים גס", "role": "optional" },
+    { "id": "salt", "qty": 1, "unit": "כף", "text": "מלח" },
+    { "id": "water", "qty": 2.5, "unit": "ליטר", "text": "מים" },
+    { "id": "parsley", "qty": null, "unit": "", "text": "פטרוזיליה קצוצה, להגשה", "role": "garnish" }
+  ],
+  "steps": [
+    "מניחים את העוף בסיר, מכסים במים ומביאים לרתיחה. מסירים את הקצף עד שהמים נקיים.",
+    "מוסיפים את הבצלים והמלח, מנמיכים את האש ומבשלים 45 דקות, עד ש...",
+    "מגישים: מה נכנס לקערה ובאיזה סדר."
+  ],
+  "tips": [
+    "אין X? משתמשים ב-Y, בכמות Z."
+  ],
+  "serve": "מה מגישים לצד המרק.",
+  "sources": [
+    { "name": "שם האתר", "url": "https://..." },
+    { "name": "שם האתר", "url": "https://..." }
+  ]
+}

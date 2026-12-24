@@ -32,6 +32,8 @@ The drawings themselves, and which ingredient maps to which drawing, are in
 - `src/data/ingredients.json`: the ingredient dictionary (names, aliases, substitutions, staples).
 - `src/data/meta.json`: soup families and the labels for types and flavors.
 
+To write a new recipe, follow [docs/recipe-guide.md](docs/recipe-guide.md) and start from [docs/recipe-template.json](docs/recipe-template.json).
+
 A recipe belongs to one `family` and can be cross-listed in others with `alsoIn`.
 The build fails if a recipe uses an ingredient or family that is not defined.
 
