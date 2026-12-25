@@ -14,15 +14,15 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 ## מרק עדשים — `lentil-soup` (soup)
 - [x] מרק עדשים כתומות — `red-lentil-soup`, local, Israeli (reference)
 - [x] מרג'ימק: מרק עדשים טורקי — `mercimek-corbasi`, world, Turkish
-- [ ] חרירה: מרק עדשים וחומוס מרוקאי — `harira`, local, Moroccan
-- [ ] מרק עדשים ירוקות צרפתי — `french-green-lentil-soup`, world, French
-- [ ] דאל שורבה: מרק עדשים הודי — `dal-shorba`, world, Indian
+- [x] חרירה: מרק עדשים וחומוס מרוקאי — `harira`, local, Moroccan
+- [x] מרק עדשים ירוקות צרפתי — `french-green-lentil-soup`, world, French
+- [x] דאל שורבה: מרק עדשים הודי — `dal-shorba`, world, Indian
 
 ## מרק דלעת — `pumpkin-soup` (soup)
 - [x] מרק דלעת — `pumpkin-soup-classic`, local, Israeli (reference)
 - [x] מרק דלעת תאילנדי בחלב קוקוס — `thai-pumpkin-coconut-soup`, world, Thai
-- [ ] מרק דלעת ובטטה עם ג'ינג'ר — `pumpkin-sweet-potato-ginger-soup`, local, Israeli
-- [ ] מרק דלעת חמאתית אמריקאי — `butternut-squash-soup`, world, American
+- [x] מרק דלעת ובטטה עם ג'ינג'ר — `pumpkin-sweet-potato-ginger-soup`, local, Israeli
+- [x] מרק דלעת חמאתית אמריקאי — `butternut-squash-soup`, world, American
 
 ## מרק קובה — `kubbeh-soup` (soup)
 - [x] קובה חמוסטה — `kubbeh-hamusta`, local, Kurdish/Iraqi (reference)
