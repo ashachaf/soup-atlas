@@ -1,0 +1,26 @@
+name: QA
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check recipes against the guide
+        run: npm run check
+      - name: Build the site
+        run: npx astro build
+      - name: Every recipe has a page
+        run: |
+          for f in src/data/recipes/*.json; do
+            slug=$(basename "$f" .json)
+            test -f "dist/recipes/$slug/index.html" || { echo "missing page for $slug"; exit 1; }
+          done

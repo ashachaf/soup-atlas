@@ -84,7 +84,7 @@ The short line in the comparison table, under "מה נותן לו את האופ�
 
 - **`type`**: one of `clear` צלול, `dumpling` עם כופתאות, `noodle` עם אטריות, `chunky` עשיר בירקות, `creamy` סמיך וקרמי, `base` ציר בסיס, `addon` תוספת. Choose by what you see in the bowl.
 - **`addIns`**: the solid items in the bowl beyond chicken and broth, as you'd say them (`תפוחי אדמה`, `אורז`, `קניידלך`). Use the existing spellings where possible.
-- **`diet`**: only labels that are true for the recipe exactly as written. Use these: `כשר`, `ללא גלוטן`, `ללא חלב`, `ללא ביצים`, `מתאים לפסח`. If a tip makes it fit (e.g. soy sauce instead of fish sauce for kashrut), don't add the label; say it in the tip.
+- **`diet`**: only labels that are true for the recipe exactly as written. Use these: `כשר`, `ללא גלוטן`, `ללא חלב`, `ללא ביצים`, `מתאים לפסח`, `צמחוני` (no meat, chicken or fish), `טבעוני` (no animal products at all). If a tip makes it fit (e.g. soy sauce instead of fish sauce for kashrut), don't add the label; say it in the tip.
 
 ### Times, servings and difficulty
 
@@ -165,8 +165,8 @@ Add it to `src/data/ingredients.json` before using it. An entry looks like this:
 
 ## 6. Spellings to reuse
 
-- **Countries**: ישראל, יוון, גאורגיה, וייטנאם, תאילנד, קולומביה, מקסיקו, הפיליפינים, קוריאה, בינלאומי.
-- **Traditions**: אשכנזי, תימני, פרסי, מרוקאי, עיראקי, הודי, יווני, גאורגי, וייטנאמי, תאילנדי, קולומביאני, מקסיקני, פיליפיני, קוריאני.
+- **Countries**: ישראל, יוון, גאורגיה, וייטנאם, תאילנד, קולומביה, מקסיקו, הפיליפינים, קוריאה, טורקיה, בינלאומי.
+- **Traditions**: ישראלי (a modern Israeli home version with no single community), אשכנזי, כורדי, טורקי, תימני, פרסי, מרוקאי, עיראקי, הודי, יווני, גאורגי, וייטנאמי, תאילנדי, קולומביאני, מקסיקני, פיליפיני, קוריאני.
 - **Foreign words**: use ג' צ' ז' with a geresh (`ג'ינג'ר`, `צ'יחירתמה`). Write `-` in ranges and approximations (`כ-14`).
 - **Units**: `ק"ג`, `מ"ל` with gershayim.
 
@@ -179,5 +179,5 @@ Add it to `src/data/ingredients.json` before using it. An entry looks like this:
 - [ ] Core ingredients pass the "is it still this soup?" test; garnishes are marked.
 - [ ] Every step has a time or a doneness cue, and no quantities.
 - [ ] Two or more sources, text written in our own words.
-- [ ] `npm run build` passes.
+- [ ] `npm run qa` passes: it checks every recipe against this guide (`npm run check`) and builds the site.
 - [ ] Checked the page on a phone-width screen.

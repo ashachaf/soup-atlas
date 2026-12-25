@@ -71,7 +71,7 @@
   "oregano": { "he": "אורגנו מיובש", "aliases": ["אורגנו"], "cat": "תבלינים" },
   "guascas": { "he": "גואסקס מיובש", "aliases": ["גואסקאס", "guascas"], "cat": "תבלינים", "subs": ["oregano"] },
   "paprika": { "he": "פפריקה מתוקה", "aliases": ["פפריקה"], "cat": "תבלינים" },
-  "allspice": { "he": "פלפל אנגלי", "aliases": ["בהרט"], "cat": "תבלינים", "subs": ["cloves"] },
+  "allspice": { "he": "פלפל אנגלי", "aliases": ["פימנטו"], "cat": "תבלינים", "subs": ["cloves"] },
   "ginseng": { "he": "שורש ג'ינסנג", "aliases": ["ג'ינסנג"], "cat": "תבלינים" },
   "jujube": { "he": "שיזף מיובש", "aliases": ["ג'וג'ובה", "תמר סיני"], "cat": "מזווה" },
   "tomato-paste": { "he": "רסק עגבניות", "cat": "מזווה" },
@@ -82,5 +82,15 @@
   "cream": { "he": "שמנת מתוקה", "aliases": ["שמנת", "שמנת חמוצה"], "cat": "מקרר" },
   "red-lentils": { "he": "עדשים כתומות", "aliases": ["עדשים אדומות", "עדשים"], "cat": "מזווה" },
   "barley": { "he": "גריסי פנינה", "aliases": ["גריסים", "גרויפן"], "cat": "מזווה" },
-  "dried-mushrooms": { "he": "פטריות מיובשות", "aliases": ["פורצ'יני", "פטריות יער"], "cat": "מזווה", "subs": ["mushrooms"] }
+  "dried-mushrooms": { "he": "פטריות מיובשות", "aliases": ["פורצ'יני", "פטריות יער"], "cat": "מזווה", "subs": ["mushrooms"] },
+  "semolina": { "he": "סולת", "cat": "מזווה" },
+  "ground-beef": { "he": "בשר בקר טחון", "aliases": ["בשר טחון"], "cat": "בשר ועוף", "subs": ["ground-chicken"] },
+  "chard": { "he": "מנגולד", "aliases": ["עלי סלק", "סלק עלים"], "cat": "ירקות", "subs": ["spinach"] },
+  "sweet-potato": { "he": "בטטה", "cat": "ירקות" },
+  "baharat": { "he": "בהרט", "aliases": ["תערובת בהרט"], "cat": "תבלינים", "subs": ["allspice"] },
+  "dried-mint": { "he": "נענע יבשה", "aliases": ["נענע מיובשת"], "cat": "תבלינים" },
+  "chili-flakes": { "he": "צ'ילי גרוס", "aliases": ["פלפל חלבי", "פול ביבר"], "cat": "תבלינים" },
+  "red-curry-paste": { "he": "משחת קארי אדום", "aliases": ["קארי אדום"], "cat": "מזווה" },
+  "pumpkin-seeds": { "he": "גרעיני דלעת", "aliases": ["גרעינים"], "cat": "מזווה" },
+  "butter": { "he": "חמאה", "cat": "מקרר" }
 }
