@@ -92,5 +92,10 @@
   "chili-flakes": { "he": "צ'ילי גרוס", "aliases": ["פלפל חלבי", "פול ביבר"], "cat": "תבלינים" },
   "red-curry-paste": { "he": "משחת קארי אדום", "aliases": ["קארי אדום"], "cat": "מזווה" },
   "pumpkin-seeds": { "he": "גרעיני דלעת", "aliases": ["גרעינים"], "cat": "מזווה" },
-  "butter": { "he": "חמאה", "cat": "מקרר" }
+  "butter": { "he": "חמאה", "cat": "מקרר" },
+  "green-lentils": { "he": "עדשים ירוקות", "aliases": ["עדשים חומות", "עדשי פוי", "עדשים"], "cat": "מזווה" },
+  "yellow-mung-dal": { "he": "עדשי מש צהובות", "aliases": ["מונג דאל", "מש קלוף"], "cat": "מזווה", "subs": ["red-lentils"] },
+  "garam-masala": { "he": "גראם מסאלה", "aliases": ["גרם מסאלה"], "cat": "תבלינים" },
+  "leek": { "he": "כרישה", "aliases": ["לוף", "פראסה"], "cat": "ירקות", "subs": ["onion"] },
+  "sage": { "he": "מרווה", "cat": "עשבי תיבול", "subs": ["thyme"] }
 }
