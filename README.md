@@ -46,3 +46,7 @@ The build fails if a recipe uses an ingredient or family that is not defined.
   `robots.txt` (it is only read at a domain root), so submit the sitemap in Google Search Console.
 - The site icon and share image in `public/` are generated from the doodles and `brand.json`.
   After changing the name, colors or drawings, run `node scripts/make-images.mjs`.
+
+## Credits
+
+Built with the help of Claude, an AI assistant.
