@@ -8,13 +8,13 @@ A second list, worked by its own daily task: beef stock, the soups built on it, 
 - **Two families:** an Asian beef soup goes in the family shown and is cross-listed with `alsoIn`.
 
 ## Stocks — `stocks` (stock)
-- [ ] ציר בקר — `beef-stock`, local, Israeli
-- [ ] דאשי: ציר יפני — `dashi`, world, Japanese
+- [x] ציר בקר — `beef-stock`, local, Israeli
+- [x] דאשי: ציר יפני — `dashi`, world, Japanese
 
 ## מרק בשר — `beef-soup` (soup)
-- [ ] מרק בשר וירקות — `beef-vegetable-soup`, local, Israeli (reference)
-- [ ] מרק גולאש הונגרי — `goulash-soup`, local, Hungarian
-- [ ] מרק בשר תימני — `yemenite-beef-soup`, local, Yemenite
+- [x] מרק בשר וירקות — `beef-vegetable-soup`, local, Israeli (reference)
+- [x] מרק גולאש הונגרי — `goulash-soup`, local, Hungarian
+- [x] מרק בשר תימני — `yemenite-beef-soup`, local, Yemenite
 - [ ] מרק בקר וגריסים — `beef-barley-soup`, local, Ashkenazi
 
 ## מרקים אסייתיים — `asian-soup` (soup)
