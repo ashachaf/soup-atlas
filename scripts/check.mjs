@@ -51,6 +51,7 @@ for (const r of recipes) {
   if (kind !== 'soup' && chars.length) bad(r, 'character should be empty for stocks and add-ons');
 
   for (const d of r.diet ?? []) if (!DIETS.has(d)) bad(r, `unknown diet label "${d}"`);
+  if ((r.diet ?? []).includes('טבעוני') && !(r.diet ?? []).includes('צמחוני')) bad(r, 'a טבעוני recipe must also be labelled צמחוני');
   if (!DIFFICULTY.has(r.difficulty)) bad(r, `difficulty must be one of ${[...DIFFICULTY].join(', ')}`);
   for (const k of ['prep', 'cook', 'servings']) if (!(r[k] > 0)) bad(r, `${k} must be a positive number`);
 

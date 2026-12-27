@@ -42,6 +42,28 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [x] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
 - [ ] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
 
+## Vegetable soups for vegetarians
+
+Four families built around one vegetable each. **Every soup in this section must be vegetarian (`צמחוני`):** use water or vegetable stock, never chicken or beef stock. Where the traditional version has meat (bacon in Spanish garlic soup, sausage in German potato soup), write the vegetarian version and mention the meat in a tip. Label it `טבעוני` too where it has no dairy or eggs.
+
+## מרק שום — `garlic-soup` (soup)
+- [ ] סופה דה אחו: מרק שום ספרדי — `sopa-de-ajo`, world, Spanish (reference)
+- [ ] צ'סנצ'קה: מרק שום צ'כי — `cesnecka`, world, Czech
+- [ ] אייגו בולידו: מרק שום פרובנסלי — `aigo-boulido`, world, French
+
+## מרק תפוחי אדמה — `potato-soup` (soup)
+- [ ] מרק תפוחי אדמה וכרישה — `potato-leek-soup`, local, Israeli (reference)
+- [ ] לוקרו דה פאפה: מרק תפוחי אדמה וגבינה אקוודורי — `locro-de-papa`, world, Ecuadorian
+- [ ] קרטופלזופה: מרק תפוחי אדמה גרמני — `kartoffelsuppe`, world, German
+
+## מרק מלפפונים — `cucumber-soup` (soup)
+- [ ] זופה אוגורקובה: מרק מלפפונים חמוצים פולני — `zupa-ogorkowa`, local, Polish (reference)
+- [ ] אב דוע' ח'יאר: מרק יוגורט ומלפפון פרסי קר — `ab-doogh-khiar`, local, Persian (also in `cold-soups`)
+
+## מרק גזר — `carrot-soup` (soup)
+- [ ] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
+- [ ] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
+
 ## מרק שעועית וקטניות — `bean-soup` (soup)
 - [ ] מרק שעועית לבנה — `white-bean-soup`, local, Balkan/Turkish (reference)
 - [ ] פסולדה: מרק שעועית יווני — `fasolada`, world, Greek
@@ -59,11 +81,11 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [ ] קקביה: מרק דייגים יווני — `kakavia`, world, Greek
 
 ## מרקים קרים — `cold-soups` (soup)
-- [ ] טרטור: מרק יוגורט ומלפפון בולגרי — `tarator`, local, Bulgarian (reference)
+- [ ] טרטור: מרק יוגורט ומלפפון בולגרי — `tarator`, local, Bulgarian (reference, also in `cucumber-soup`)
 - [ ] חולודניק: מרק סלק קר — `chlodnik`, local, Polish/Lithuanian
 
 ## מרקי קרם ירקות — `cream-soups` (soup)
 - [ ] מרק כרובית — `cauliflower-soup`, local, Israeli (reference)
 - [ ] מרק אפונה ונענע — `pea-mint-soup`, world, British
 - [ ] מרק ברוקולי — `broccoli-soup`, local, Israeli
-- [ ] ויסוואז — `vichyssoise`, world, French (also in `cold-soups`)
+- [ ] ויסוואז — `vichyssoise`, world, French (also in `cold-soups` and `potato-soup`)

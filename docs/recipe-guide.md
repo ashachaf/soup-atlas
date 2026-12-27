@@ -84,7 +84,7 @@ The short line in the comparison table, under "מה נותן לו את האופ�
 
 - **`type`**: one of `clear` צלול, `dumpling` עם כופתאות, `noodle` עם אטריות, `chunky` עשיר בירקות, `creamy` סמיך וקרמי, `base` ציר בסיס, `addon` תוספת. Choose by what you see in the bowl.
 - **`addIns`**: the solid items in the bowl beyond chicken and broth, as you'd say them (`תפוחי אדמה`, `אורז`, `קניידלך`). Use the existing spellings where possible.
-- **`diet`**: only labels that are true for the recipe exactly as written. Use these: `כשר`, `ללא גלוטן`, `ללא חלב`, `ללא ביצים`, `מתאים לפסח`, `צמחוני` (no meat, chicken or fish), `טבעוני` (no animal products at all). If a tip makes it fit (e.g. soy sauce instead of fish sauce for kashrut), don't add the label; say it in the tip.
+- **`diet`**: only labels that are true for the recipe exactly as written. Use these: `כשר`, `ללא גלוטן`, `ללא חלב`, `ללא ביצים`, `מתאים לפסח`, `צמחוני` (no meat, chicken or fish), `טבעוני` (no animal products at all; a vegan recipe also gets `צמחוני`). If a tip makes it fit (e.g. soy sauce instead of fish sauce for kashrut), don't add the label; say it in the tip.
 
 ### Times, servings and difficulty
 
