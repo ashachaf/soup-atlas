@@ -116,5 +116,20 @@
   "bell-pepper": {"he": "פלפל מתוק", "aliases": ["גמבה", "פלפל אדום"], "cat": "ירקות"},
   "caraway": {"he": "קימל", "aliases": ["זרעי קימל"], "cat": "תבלינים", "subs": ["cumin"]},
   "sauerkraut": {"he": "כרוב כבוש", "aliases": ["כרוב חמוץ"], "cat": "מזווה"},
-  "cucumber": {"he": "מלפפון", "aliases": ["מלפפונים"], "cat": "ירקות"}
+  "cucumber": {"he": "מלפפון", "aliases": ["מלפפונים"], "cat": "ירקות"},
+  "soy-sauce": {"he": "רוטב סויה", "aliases": ["סויה", "שויו"], "cat": "מזווה"},
+  "mirin": {"he": "מירין", "cat": "מזווה"},
+  "sake": {"he": "סאקה", "cat": "מזווה", "subs": ["mirin"]},
+  "ramen-noodles": {"he": "אטריות ראמן", "aliases": ["ראמן"], "cat": "מזווה"},
+  "nori": {"he": "אצת נורי", "aliases": ["נורי"], "cat": "מזווה"},
+  "sesame-oil": {"he": "שמן שומשום", "cat": "מזווה"},
+  "miso": {"he": "משחת מיסו", "aliases": ["מיסו"], "cat": "מקרר"},
+  "tofu": {"he": "טופו", "cat": "מקרר"},
+  "wakame": {"he": "אצת וואקאמה", "aliases": ["וואקאמה"], "cat": "מזווה"},
+  "doubanjiang": {"he": "דובנג'יאנג", "aliases": ["משחת שעועית חריפה", "טובנג'אן"], "cat": "מזווה"},
+  "rice-wine": {"he": "יין אורז שאושינג", "aliases": ["יין אורז", "שאושינג"], "cat": "מזווה"},
+  "sichuan-pepper": {"he": "פלפל סצ'ואן", "cat": "תבלינים"},
+  "wheat-noodles": {"he": "אטריות חיטה", "aliases": ["אודון"], "cat": "מזווה"},
+  "bok-choy": {"he": "בוק צ'וי", "aliases": ["פאק צ'וי"], "cat": "ירקות", "subs": ["spinach"]},
+  "pickled-mustard-greens": {"he": "עלי חרדל כבושים", "cat": "מזווה", "subs": ["sauerkraut"]}
 }
