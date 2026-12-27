@@ -33,13 +33,13 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [x] מרק ירקות ביתי — `israeli-vegetable-soup`, local, Israeli (reference)
 - [x] מינסטרונה — `minestrone`, world, Italian
 - [x] מרק בצל צרפתי — `french-onion-soup`, world, French
-- [ ] שצ'י: מרק כרוב רוסי — `shchi`, local, Russian
-- [ ] בורשט — `borscht`, local, Ukrainian/Russian
+- [x] שצ'י: מרק כרוב רוסי — `shchi`, local, Russian
+- [x] בורשט — `borscht`, local, Ukrainian/Russian
 
 ## מרק עגבניות — `tomato-soup` (soup)
-- [ ] מרק עגבניות קלוי — `roasted-tomato-soup`, local, Israeli (reference)
-- [ ] פאפה אל פומודורו — `pappa-al-pomodoro`, world, Italian
-- [ ] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
+- [x] מרק עגבניות קלוי — `roasted-tomato-soup`, local, Israeli (reference)
+- [x] פאפה אל פומודורו — `pappa-al-pomodoro`, world, Italian
+- [x] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
 - [ ] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
 
 ## מרק שעועית וקטניות — `bean-soup` (soup)
