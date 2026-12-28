@@ -133,5 +133,14 @@
   "bok-choy": {"he": "בוק צ'וי", "aliases": ["פאק צ'וי"], "cat": "ירקות", "subs": ["spinach"]},
   "pickled-mustard-greens": {"he": "עלי חרדל כבושים", "cat": "מזווה", "subs": ["sauerkraut"]},
   "smoked-paprika": {"he": "פפריקה מעושנת", "cat": "תבלינים", "subs": ["paprika"]},
-  "marjoram": {"he": "מיורן מיובש", "aliases": ["מיורן", "מרג'ורם"], "cat": "תבלינים", "subs": ["oregano"]}
+  "marjoram": {"he": "מיורן מיובש", "aliases": ["מיורן", "מרג'ורם"], "cat": "תבלינים", "subs": ["oregano"]},
+  "daikon": {"he": "צנון דייקון", "aliases": ["דייקון", "צנון לבן"], "cat": "ירקות"},
+  "glass-noodles": {"he": "אטריות זכוכית", "aliases": ["אטריות שעועית", "אטריות בטטה"], "cat": "מזווה", "subs": ["rice-noodles"]},
+  "wood-ear": {"he": "פטריות אוזן עץ", "aliases": ["אוזן עץ"], "cat": "מזווה"},
+  "bamboo-shoots": {"he": "נצרי במבוק", "aliases": ["במבוק"], "cat": "מזווה"},
+  "cornstarch": {"he": "קורנפלור", "aliases": ["עמילן תירס"], "cat": "מזווה"},
+  "white-pepper": {"he": "פלפל לבן", "cat": "תבלינים", "subs": ["black-pepper"]},
+  "wonton-wrappers": {"he": "דפי וונטון", "aliases": ["עלי וונטון", "עלי גיוזה"], "cat": "מקרר"},
+  "shrimp": {"he": "שרימפס", "aliases": ["חסילונים", "גמבס"], "cat": "בשר ועוף"},
+  "laksa-paste": {"he": "משחת לקסה", "aliases": ["לקסה"], "cat": "מזווה", "subs": ["red-curry-paste"]}
 }

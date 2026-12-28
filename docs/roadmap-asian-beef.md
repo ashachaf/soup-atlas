@@ -22,10 +22,10 @@ A second list, worked by its own daily task: beef stock, the soups built on it, 
 - [x] פו בו: מרק בקר וייטנאמי — `pho-bo`, world, Vietnamese (family `pho`, also in `beef-soup`)
 - [x] מרק מיסו — `miso-soup`, world, Japanese
 - [x] מרק אטריות בקר טייוואני — `taiwanese-beef-noodle-soup`, world, Taiwanese (also in `beef-soup`)
-- [ ] גלביטאנג: מרק צלעות קוריאני — `galbitang`, world, Korean (also in `beef-soup`)
-- [ ] מרק חמוץ־חריף סיני — `hot-and-sour-soup`, world, Chinese
-- [ ] מרק וונטון — `wonton-soup`, world, Chinese
-- [ ] טום יאם — `tom-yum`, world, Thai
-- [ ] לקסה — `laksa`, world, Malaysian
+- [x] גלביטאנג: מרק צלעות קוריאני — `galbitang`, world, Korean (also in `beef-soup`)
+- [x] מרק חמוץ־חריף סיני — `hot-and-sour-soup`, world, Chinese
+- [x] מרק וונטון — `wonton-soup`, world, Chinese
+- [x] טום יאם — `tom-yum`, world, Thai
+- [x] לקסה — `laksa`, world, Malaysian
 - [ ] סולונגטאנג: מרק עצמות בקר קוריאני — `seolleongtang`, world, Korean (also in `beef-soup`)
 - [ ] קימצ'י ג'יגה — `kimchi-jjigae`, world, Korean
