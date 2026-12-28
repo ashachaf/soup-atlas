@@ -40,19 +40,19 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [x] מרק עגבניות קלוי — `roasted-tomato-soup`, local, Israeli (reference)
 - [x] פאפה אל פומודורו — `pappa-al-pomodoro`, world, Italian
 - [x] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
-- [ ] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
+- [x] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
 
 ## Vegetable soups for vegetarians
 
 Four families built around one vegetable each. **Every soup in this section must be vegetarian (`צמחוני`):** use water or vegetable stock, never chicken or beef stock. Where the traditional version has meat (bacon in Spanish garlic soup, sausage in German potato soup), write the vegetarian version and mention the meat in a tip. Label it `טבעוני` too where it has no dairy or eggs.
 
 ## מרק שום — `garlic-soup` (soup)
-- [ ] סופה דה אחו: מרק שום ספרדי — `sopa-de-ajo`, world, Spanish (reference)
-- [ ] צ'סנצ'קה: מרק שום צ'כי — `cesnecka`, world, Czech
-- [ ] אייגו בולידו: מרק שום פרובנסלי — `aigo-boulido`, world, French
+- [x] סופה דה אחו: מרק שום ספרדי — `sopa-de-ajo`, world, Spanish (reference)
+- [x] צ'סנצ'קה: מרק שום צ'כי — `cesnecka`, world, Czech
+- [x] אייגו בולידו: מרק שום פרובנסלי — `aigo-boulido`, world, French
 
 ## מרק תפוחי אדמה — `potato-soup` (soup)
-- [ ] מרק תפוחי אדמה וכרישה — `potato-leek-soup`, local, Israeli (reference)
+- [x] מרק תפוחי אדמה וכרישה — `potato-leek-soup`, local, Israeli (reference)
 - [ ] לוקרו דה פאפה: מרק תפוחי אדמה וגבינה אקוודורי — `locro-de-papa`, world, Ecuadorian
 - [ ] קרטופלזופה: מרק תפוחי אדמה גרמני — `kartoffelsuppe`, world, German
 

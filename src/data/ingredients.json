@@ -131,5 +131,7 @@
   "sichuan-pepper": {"he": "פלפל סצ'ואן", "cat": "תבלינים"},
   "wheat-noodles": {"he": "אטריות חיטה", "aliases": ["אודון"], "cat": "מזווה"},
   "bok-choy": {"he": "בוק צ'וי", "aliases": ["פאק צ'וי"], "cat": "ירקות", "subs": ["spinach"]},
-  "pickled-mustard-greens": {"he": "עלי חרדל כבושים", "cat": "מזווה", "subs": ["sauerkraut"]}
+  "pickled-mustard-greens": {"he": "עלי חרדל כבושים", "cat": "מזווה", "subs": ["sauerkraut"]},
+  "smoked-paprika": {"he": "פפריקה מעושנת", "cat": "תבלינים", "subs": ["paprika"]},
+  "marjoram": {"he": "מיורן מיובש", "aliases": ["מיורן", "מרג'ורם"], "cat": "תבלינים", "subs": ["oregano"]}
 }
