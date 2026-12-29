@@ -1,6 +1,6 @@
 # Soup roadmap
 
-The main plan for growing the site to about 60 soups. Asian soups, beef stock and beef soups have their own list, [roadmap-asian-beef.md](roadmap-asian-beef.md), worked by a second daily task. The daily task takes the **first 5 unchecked soups** in order, writes them following [recipe-guide.md](recipe-guide.md), and ticks them off here in the same pull request.
+The main plan for growing the site. Asian soups, beef stock and beef soups have their own list, [roadmap-asian-beef.md](roadmap-asian-beef.md), worked by a second daily task. The daily task takes the **first 5 unchecked soups** in order, writes them following [recipe-guide.md](recipe-guide.md), and ticks them off here in the same pull request.
 
 **Rules for whoever works from this list:**
 - **New families:** a family is added to `src/data/meta.json` only together with its first recipe. Use the slug, title and kind given in the family's heading, and write a one-sentence intro in the style of the existing ones.
@@ -39,12 +39,14 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [x] מינסטרונה — `minestrone`, world, Italian
 - [x] שצ'י: מרק כרוב רוסי — `shchi`, local, Russian
 - [x] בורשט — `borscht`, local, Ukrainian/Russian
+- [ ] קאלדו ורדה: מרק קייל ותפוחי אדמה פורטוגלי — `caldo-verde`, world, Portuguese (also in `potato-soup`)
 
 ## מרק עגבניות — `tomato-soup` (soup)
 - [x] מרק עגבניות קלוי — `roasted-tomato-soup`, local, Israeli (reference)
 - [x] פאפה אל פומודורו — `pappa-al-pomodoro`, world, Italian
 - [x] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
 - [x] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
+- [ ] סופה דה טורטיה: מרק טורטיות מקסיקני — `sopa-de-tortilla`, world, Mexican
 
 ## Vegetable soups for vegetarians
 
@@ -100,22 +102,38 @@ Add-ons go in the existing `addons` family (kind `addon`, no `character`, no fla
 - [ ] פסטה א פג'ולי — `pasta-e-fagioli`, world, Italian
 - [ ] מרק שעועית שחורה קובני — `cuban-black-bean-soup`, world, Cuban
 - [ ] מרק אפונה יבשה — `split-pea-soup`, local, Ashkenazi
+- [ ] אש רשטה: מרק קטניות, עשבים ואטריות פרסי — `ash-reshteh`, local, Persian
+- [ ] ביסארה: מרק פול מרוקאי — `bissara`, local, Moroccan
+- [ ] לבלבי: מרק חומוס תוניסאי — `lablabi`, local, Tunisian
+- [ ] ריבוליטה: מרק ירקות ושעועית טוסקני — `ribollita`, world, Tuscan (also in `vegetable-soup`)
 
 ## מרק פטריות — `mushroom-soup` (soup, shelf `veg`)
 - [ ] מרק פטריות קרמי — `cream-of-mushroom-soup`, local, Israeli (reference)
 - [ ] מרק פטריות וגריסים — `mushroom-barley-soup`, local, Ashkenazi
+- [ ] זופה גז'יבובה: מרק פטריות יער פולני — `zupa-grzybowa`, local, Polish
 
 ## מרק דגים — `fish-soup` (soup, shelf `meat`)
 - [ ] בויאבז — `bouillabaisse`, world, French (reference)
 - [ ] מרק דגים תוניסאי — `tunisian-fish-soup`, local, Tunisian
 - [ ] קקביה: מרק דייגים יווני — `kakavia`, world, Greek
+- [ ] הלאסלה: מרק דגים הונגרי בפפריקה — `halaszle`, world, Hungarian
+- [ ] אוחה: מרק דגים רוסי צלול — `ukha`, local, Russian
 
 ## מרקים קרים — `cold-soups` (soup)
 - [ ] טרטור: מרק יוגורט ומלפפון בולגרי — `tarator`, local, Bulgarian (reference, also in `cucumber-soup`)
 - [ ] חולודניק: מרק סלק קר — `chlodnik`, local, Polish/Lithuanian
+- [ ] אוקרושקה: מרק קר רוסי — `okroshka`, local, Russian
+- [ ] מגיילבש: מרק דובדבנים חמוצים קר — `meggyleves`, local, Hungarian
+- [ ] אחו בלנקו: מרק שקדים ושום קר — `ajo-blanco`, world, Spanish
 
 ## מרקי קרם ירקות — `cream-soups` (soup, shelf `veg`)
 - [ ] מרק כרובית — `cauliflower-soup`, local, Israeli (reference)
 - [ ] מרק אפונה ונענע — `pea-mint-soup`, world, British
 - [ ] מרק ברוקולי — `broccoli-soup`, local, Israeli
 - [ ] ויסוואז — `vichyssoise`, world, French (also in `cold-soups` and `potato-soup`)
+
+## עוד מרקי עוף — `chicken-soup` (soup)
+The family already has its reference, so none of these is one.
+- [ ] מרק פריקה עם עוף — `freekeh-soup`, local, Palestinian/Levantine
+- [ ] סטרצ'טלה: מרק ביצה ופרמזן איטלקי — `stracciatella`, world, Italian
+- [ ] קלדו דה פויו: מרק עוף מקסיקני — `caldo-de-pollo`, world, Mexican
