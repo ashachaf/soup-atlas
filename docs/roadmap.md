@@ -53,15 +53,15 @@ Four families built around one vegetable each. **Every soup in this section must
 
 ## מרק תפוחי אדמה — `potato-soup` (soup)
 - [x] מרק תפוחי אדמה וכרישה — `potato-leek-soup`, local, Israeli (reference)
-- [ ] לוקרו דה פאפה: מרק תפוחי אדמה וגבינה אקוודורי — `locro-de-papa`, world, Ecuadorian
-- [ ] קרטופלזופה: מרק תפוחי אדמה גרמני — `kartoffelsuppe`, world, German
+- [x] לוקרו דה פאפה: מרק תפוחי אדמה וגבינה אקוודורי — `locro-de-papa`, world, Ecuadorian
+- [x] קרטופלזופה: מרק תפוחי אדמה גרמני — `kartoffelsuppe`, world, German
 
 ## מרק מלפפונים — `cucumber-soup` (soup)
-- [ ] זופה אוגורקובה: מרק מלפפונים חמוצים פולני — `zupa-ogorkowa`, local, Polish (reference)
-- [ ] אב דוע' ח'יאר: מרק יוגורט ומלפפון פרסי קר — `ab-doogh-khiar`, local, Persian (also in `cold-soups`)
+- [x] זופה אוגורקובה: מרק מלפפונים חמוצים פולני — `zupa-ogorkowa`, local, Polish (reference)
+- [x] אב דוע' ח'יאר: מרק יוגורט ומלפפון פרסי קר — `ab-doogh-khiar`, local, Persian (also in `cold-soups`)
 
 ## מרק גזר — `carrot-soup` (soup)
-- [ ] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
+- [x] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
 - [ ] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
 
 ## מרק שעועית וקטניות — `bean-soup` (soup)

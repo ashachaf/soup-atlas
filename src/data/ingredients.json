@@ -142,5 +142,15 @@
   "white-pepper": {"he": "פלפל לבן", "cat": "תבלינים", "subs": ["black-pepper"]},
   "wonton-wrappers": {"he": "דפי וונטון", "aliases": ["עלי וונטון", "עלי גיוזה"], "cat": "מקרר"},
   "shrimp": {"he": "שרימפס", "aliases": ["חסילונים", "גמבס"], "cat": "בשר ועוף"},
-  "laksa-paste": {"he": "משחת לקסה", "aliases": ["לקסה"], "cat": "מזווה", "subs": ["red-curry-paste"]}
+  "laksa-paste": {"he": "משחת לקסה", "aliases": ["לקסה"], "cat": "מזווה", "subs": ["red-curry-paste"]},
+
+  "pickled-cucumbers": { "he": "מלפפונים חמוצים במלח", "aliases": ["חמוצים", "מי חמוצים", "מלפפון חמוץ"], "cat": "מזווה" },
+  "milk": { "he": "חלב", "cat": "מקרר" },
+  "yogurt": { "he": "יוגורט", "aliases": ["לבן", "אשל"], "cat": "מקרר" },
+  "sour-cream": { "he": "שמנת חמוצה", "cat": "מקרר", "subs": ["yogurt"] },
+  "mozzarella": { "he": "גבינת מוצרלה", "aliases": ["מוצרלה"], "cat": "מקרר" },
+  "walnuts": { "he": "אגוזי מלך", "aliases": ["אגוזים"], "cat": "מזווה" },
+  "raisins": { "he": "צימוקים", "cat": "מזווה" },
+  "rose-petals": { "he": "עלי ורדים מיובשים", "aliases": ["ורד"], "cat": "תבלינים" },
+  "nutmeg": { "he": "אגוז מוסקט", "aliases": ["מוסקט"], "cat": "תבלינים" }
 }
