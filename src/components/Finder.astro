@@ -32,17 +32,22 @@ const diets = ['צמחוני', 'טבעוני', 'ללא גלוטן', 'ללא חל
 const TIMES = [[30, "עד 30 דק'"], [60, 'עד שעה'], [120, 'עד שעתיים']];
 
 // Each filter: chips in a row. "all" means every chosen value must hold; "single" allows one choice.
-// A family with only a few versions is easier to scan than to filter, so it gets search and pantry only.
+// A family with only a few versions is easier to scan than to filter, so it gets the diet filter only.
+// Diet and time options appear only when they split the list: some versions match, some don't.
 const FEW = 6;
-const filters = pool.length < FEW ? [] : [
+const splits = (pred) => { const n = pool.filter(pred).length; return n > 0 && n < pool.length; };
+const dietFilter = { key: 'diet', label: 'תזונה', all: true, options: diets.filter((d) => splits((r) => r.diet.includes(d))).map((d) => [d, d]) };
+// On a family page, labels every version shares are stated once instead of offered as a filter.
+const sharedDiets = family && pool.length > 1 ? diets.filter((d) => pool.every((r) => r.diet.includes(d))) : [];
+const filters = (pool.length < FEW ? [dietFilter] : [
   { key: 'type', label: 'סוג', options: uniq(pool.map((r) => r.type)).map((t) => [t, META.types[t]]) },
   family
     ? { key: 'tradition', label: 'מסורת', options: uniq(pool.map((r) => r.tradition)).map((t) => [t, t]) }
     : { key: 'region', label: 'אזור', options: present(uniq(pool.map(regionOf)), META.regions.map((g) => g.title)).map((t) => [t, t]) },
   { key: 'flavor', label: 'טעם', all: true, options: Object.keys(META.flavors).filter((k) => pool.some((r) => r.flavor[k] >= 2)).map((k) => [k, META.flavors[k]]) },
-  { key: 'diet', label: 'תזונה', all: true, options: present(uniq(pool.flatMap((r) => r.diet)), diets).map((d) => [d, d]) },
-  { key: 'time', label: 'זמן', single: true, options: TIMES.filter(([t]) => { const n = pool.filter((r) => totalTime(r) <= t).length; return n > 0 && n < pool.length; }).map(([t, l]) => [String(t), l]) },
-].filter((f) => f.options.length > (f.key === 'time' ? 0 : 1));
+  dietFilter,
+  { key: 'time', label: 'זמן', single: true, options: TIMES.filter(([t]) => splits((r) => totalTime(r) <= t)).map(([t, l]) => [String(t), l]) },
+]).filter((f) => f.options.length > (f.key === 'time' || f.key === 'diet' ? 0 : 1));
 
 const pantryIds = uniq(pool.flatMap((r) => ids(r)));
 const cats = uniq(pantryIds.map((id) => ING[id].cat));
@@ -72,12 +77,13 @@ const data = {
   <div class="finder-panel">
     <div class="finder-top">
       <input type="search" id="f-q" placeholder="חיפוש מרק או מרכיב" aria-label="חיפוש מרקים" />
-      {filters.length > 0 && (
+      {filters.length > 1 && (
         <button class="btn filter-toggle" type="button" id="f-toggle" aria-expanded="false" aria-controls="f-filters">סינון <span id="f-count"></span></button>
       )}
     </div>
+    {sharedDiets.length > 0 && <p class="shared-diets muted small">כל הגרסאות כאן: {sharedDiets.join(' · ')}</p>}
     {filters.length > 0 && (
-      <div class="filters" id="f-filters">
+      <div class:list={['filters', { always: filters.length === 1 }]} id="f-filters">
         {filters.map((f) => (
           <div class="filter-row">
             <span>{f.label}</span>

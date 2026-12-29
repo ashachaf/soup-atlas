@@ -67,11 +67,12 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .finder-top input[type='search'] { flex: 1; min-width: 0; }
 .filters { display: grid; gap: 14px; }
 .filters-foot { margin: 0; }
+.shared-diets { margin: 0; }
 .filter-toggle { display: none; white-space: nowrap; }
 @media (max-width: 760px) {
   .filter-toggle { display: inline-block; }
   .filters { display: none; }
-  .finder.open .filters { display: grid; }
+  .finder.open .filters, .filters.always { display: grid; }
   .finder.open .filter-toggle { background: var(--accent-soft); }
   .filter-row { grid-template-columns: 1fr; gap: 6px; }
   .filter-row > span { padding-top: 0; }
