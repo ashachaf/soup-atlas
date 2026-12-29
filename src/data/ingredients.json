@@ -84,6 +84,7 @@
   "barley": { "he": "גריסי פנינה", "aliases": ["גריסים", "גרויפן"], "cat": "מזווה" },
   "dried-mushrooms": { "he": "פטריות מיובשות", "aliases": ["פורצ'יני", "פטריות יער"], "cat": "מזווה", "subs": ["mushrooms"] },
   "semolina": { "he": "סולת", "cat": "מזווה" },
+  "ground-pork": { "he": "חזיר טחון", "aliases": ["בשר חזיר טחון"], "cat": "בשר ועוף", "subs": ["ground-chicken"] },
   "ground-beef": { "he": "בשר בקר טחון", "aliases": ["בשר טחון"], "cat": "בשר ועוף", "subs": ["ground-chicken"] },
   "chard": { "he": "מנגולד", "aliases": ["עלי סלק", "סלק עלים"], "cat": "ירקות", "subs": ["spinach"] },
   "sweet-potato": { "he": "בטטה", "cat": "ירקות" },
