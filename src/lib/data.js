@@ -82,3 +82,10 @@ export function fmtTime(min) {
   const hours = h === 1 ? 'שעה' : h === 2 ? 'שעתיים' : `${h} שעות`;
   return m ? `${hours} ו-${m} דק'` : hours;
 }
+
+/** Region title of a tradition (stocks and add-ons have none). */
+const REGION = new Map(META.regions.flatMap((g) => g.traditions.map((t) => [t, g.title])));
+export const regionOf = (r) => REGION.get(r.tradition) ?? null;
+
+/** True for soups, false for stocks and add-ons. */
+export const isSoup = (r) => META.families[r.family].kind === 'soup';

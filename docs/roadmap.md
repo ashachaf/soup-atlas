@@ -64,18 +64,18 @@ Four families built around one vegetable each. **Every soup in this section must
 - [x] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
 - [ ] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
 
-## מרק שעועית וקטניות — `bean-soup` (soup)
+## מרק שעועית וקטניות — `bean-soup` (soup, shelf `legumes`)
 - [ ] מרק שעועית לבנה — `white-bean-soup`, local, Balkan/Turkish (reference)
 - [ ] פסולדה: מרק שעועית יווני — `fasolada`, world, Greek
 - [ ] פסטה א פג'ולי — `pasta-e-fagioli`, world, Italian
 - [ ] מרק שעועית שחורה קובני — `cuban-black-bean-soup`, world, Cuban
 - [ ] מרק אפונה יבשה — `split-pea-soup`, local, Ashkenazi
 
-## מרק פטריות — `mushroom-soup` (soup)
+## מרק פטריות — `mushroom-soup` (soup, shelf `veg`)
 - [ ] מרק פטריות קרמי — `cream-of-mushroom-soup`, local, Israeli (reference)
 - [ ] מרק פטריות וגריסים — `mushroom-barley-soup`, local, Ashkenazi
 
-## מרק דגים — `fish-soup` (soup)
+## מרק דגים — `fish-soup` (soup, shelf `meat`)
 - [ ] בויאבז — `bouillabaisse`, world, French (reference)
 - [ ] מרק דגים תוניסאי — `tunisian-fish-soup`, local, Tunisian
 - [ ] קקביה: מרק דייגים יווני — `kakavia`, world, Greek
@@ -84,7 +84,7 @@ Four families built around one vegetable each. **Every soup in this section must
 - [ ] טרטור: מרק יוגורט ומלפפון בולגרי — `tarator`, local, Bulgarian (reference, also in `cucumber-soup`)
 - [ ] חולודניק: מרק סלק קר — `chlodnik`, local, Polish/Lithuanian
 
-## מרקי קרם ירקות — `cream-soups` (soup)
+## מרקי קרם ירקות — `cream-soups` (soup, shelf `veg`)
 - [ ] מרק כרובית — `cauliflower-soup`, local, Israeli (reference)
 - [ ] מרק אפונה ונענע — `pea-mint-soup`, world, British
 - [ ] מרק ברוקולי — `broccoli-soup`, local, Israeli

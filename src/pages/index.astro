@@ -1,10 +1,80 @@
 ---
+// The home page is a menu, not a list: search, a few quick ways in, the families on shelves
+// and a handful of soups to start from. The full list with every filter lives on /soups/.
 import Base from '../layouts/Base.astro';
-import Finder from '../components/Finder.astro';
-import { BRAND, recipes } from '../lib/data.js';
+import { BRAND, META, link, recipes, bySlug, familyMembers, isSoup, topFlavors, totalTime, fmtTime } from '../lib/data.js';
+
+const soups = recipes.filter(isSoup);
+const count = (pred) => soups.filter(pred).length;
+
+const quick = [
+  { label: 'צמחוני', href: '/soups/?diet=צמחוני', n: count((r) => r.diet.includes('צמחוני')) },
+  { label: 'טבעוני', href: '/soups/?diet=טבעוני', n: count((r) => r.diet.includes('טבעוני')) },
+  { label: 'עד שעה', href: '/soups/?time=60', n: count((r) => totalTime(r) <= 60) },
+  { label: 'מרקים קרים', href: '/soups/cold-soups/', n: familyMembers('cold-soups').length },
+].filter((q) => q.n > 0);
+
+const shelves = META.shelves
+  .map((s) => ({
+    ...s,
+    families: Object.entries(META.families)
+      .filter(([, f]) => f.kind === 'soup' && f.shelf === s.key)
+      .map(([key, f]) => {
+        const members = familyMembers(key);
+        return { key, title: f.title, n: members.length, examples: [...members].sort((a, b) => Number(b.reference && b.family === key) - Number(a.reference && a.family === key)).slice(0, 3).map((r) => r.short) };
+      })
+      .filter((f) => f.n > 0),
+  }))
+  .filter((s) => s.families.length);
+
+const featured = (META.featured ?? []).map((s) => bySlug[s]).filter(Boolean);
 ---
-<Base description={`${recipes.length} מתכוני מרק עם חיפוש לפי סוג, מסורת, טעם ומרכיבים שיש בבית. כל הגרסאות של כל מרק זו לצד זו.`}>
+<Base description={`${soups.length} מתכוני מרק מ-${shelves.reduce((n, s) => n + s.families.length, 0)} משפחות: מרק עוף, עדשים, ירקות, מרקים אסייתיים ועוד. חיפוש לפי טעם, מסורת, תזונה ומה שיש בבית.`}>
   <h1>{BRAND.name}</h1>
-  <p class="lead">{BRAND.tagline}. מסננים לפי סוג, מסורת וטעם, או מסמנים מה יש במקרר ורואים איזה מרק הכי קרוב.</p>
-  <Finder />
+  <p class="lead">{BRAND.tagline}. {soups.length} מרקים ממטבחים מכל העולם.</p>
+
+  <form class="home-search" action={link('/soups/')} method="get" role="search">
+    <input type="search" name="q" placeholder="איזה מרק בא לך? שם, מסורת או מרכיב" aria-label="חיפוש מרקים" />
+    <button class="btn primary" type="submit">חיפוש</button>
+  </form>
+
+  <nav class="quick" aria-label="קיצורי דרך">
+    {quick.map((q) => <a class="chip" href={link(q.href)}>{q.label} <span class="muted">{q.n}</span></a>)}
+    <a class="chip herb-chip" href={link('/soups/?pantry=1')}>מה יש לי בבית?</a>
+  </nav>
+
+  {shelves.map((s) => (
+    <section class="shelf">
+      <h2>{s.title}</h2>
+      <div class="tiles">
+        {s.families.map((f) => (
+          <a class="tile" href={link(`/soups/${f.key}/`)}>
+            <span class="tile-head"><b>{f.title}</b><span class="muted small">{f.n === 1 ? 'מתכון אחד' : `${f.n} גרסאות`}</span></span>
+            <span class="muted small">{f.examples.join(' · ')}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <p class="also">וגם: <a href={link('/soups/stocks/')}>{META.families.stocks.title}</a> · <a href={link('/soups/addons/')}>{META.families.addons.title}</a> · <a href={link('/soups/')}>כל {soups.length} המרקים</a></p>
+
+  {featured.length > 0 && (
+    <section class="shelf">
+      <h2>מאיפה להתחיל</h2>
+      <div class="cards">
+        {featured.map((r) => (
+          <a class="card" href={link(`/recipes/${r.slug}/`)}>
+            <h3>{r.title}</h3>
+            <div class="tags">
+              <span class="tag">{r.tradition}</span>
+              {topFlavors(r).slice(0, 2).map((f) => <span class="tag plain">{META.flavors[f]}</span>)}
+              <span class="tag plain">{fmtTime(totalTime(r))}</span>
+            </div>
+            <p>{r.summary}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 </Base>

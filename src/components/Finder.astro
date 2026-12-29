@@ -1,43 +1,67 @@
 ---
 // Search, filters and pantry matching. Cards are rendered on the server (so links are crawlable)
 // and the script below only hides, reorders and annotates them.
-import { link, recipes, ING, META, inFamily, coreIds, ids, topFlavors, totalTime, fmtTime } from '../lib/data.js';
+// On a family page the cards are grouped into local and world versions; everywhere else they
+// form one grid, so the page doesn't break into a section per family.
+import { link, recipes, ING, META, inFamily, coreIds, ids, topFlavors, totalTime, fmtTime, regionOf } from '../lib/data.js';
 
 const { family, kind } = Astro.props;
-const pool = family
+const familyKeys = Object.keys(META.families);
+const rank = (r) => (r.reference ? 0 : r.scope === 'local' ? 1 : 2);
+const pool = (family
   ? recipes.filter((r) => inFamily(r, family))
   : kind
     ? recipes.filter((r) => META.families[r.family].kind === kind)
-    : recipes;
+    : recipes
+).sort((a, b) => familyKeys.indexOf(a.family) - familyKeys.indexOf(b.family) || rank(a) - rank(b) || a.title.localeCompare(b.title, 'he'));
 
-// Home groups by family; a family page groups by local vs. world versions.
-const groupKey = (r) => (family ? r.scope : r.family);
-const groupDefs = family
+const groups = family
   ? [
       { key: 'local', title: META.families[family].compare === false ? META.families[family].title : 'הגרסאות הביתיות', compare: META.families[family].compare !== false },
       { key: 'world', title: `${META.families[family].title} מהעולם`, compare: true },
     ]
-  : Object.entries(META.families).map(([key, f]) => ({ key, title: f.title, href: link(`/soups/${key}/`), compare: f.compare !== false }));
-const groups = groupDefs
-  .map((g) => ({ ...g, items: pool.filter((r) => groupKey(r) === g.key) }))
-  .filter((g) => g.items.length);
+      .map((g) => ({ ...g, items: pool.filter((r) => r.scope === g.key) }))
+      .filter((g) => g.items.length)
+  : [{ key: 'all', title: null, items: pool }];
+// A family with only local or only world versions doesn't need a heading over its one group.
+if (groups.length === 1) groups[0].title = null;
 
 const uniq = (arr) => [...new Set(arr)];
-const types = uniq(pool.map((r) => r.type));
-const traditions = uniq(pool.map((r) => r.tradition));
-const flavors = Object.keys(META.flavors).filter((k) => pool.some((r) => r.flavor[k] >= 2));
+const present = (values, order) => order.filter((v) => values.includes(v));
+const diets = ['צמחוני', 'טבעוני', 'ללא גלוטן', 'ללא חלב', 'כשר'];
+const TIMES = [[30, "עד 30 דק'"], [60, 'עד שעה'], [120, 'עד שעתיים']];
+
+// Each filter: chips in a row. "all" means every chosen value must hold; "single" allows one choice.
+// A family with only a few versions is easier to scan than to filter, so it gets search and pantry only.
+const FEW = 6;
+const filters = pool.length < FEW ? [] : [
+  { key: 'type', label: 'סוג', options: uniq(pool.map((r) => r.type)).map((t) => [t, META.types[t]]) },
+  family
+    ? { key: 'tradition', label: 'מסורת', options: uniq(pool.map((r) => r.tradition)).map((t) => [t, t]) }
+    : { key: 'region', label: 'אזור', options: present(uniq(pool.map(regionOf)), META.regions.map((g) => g.title)).map((t) => [t, t]) },
+  { key: 'flavor', label: 'טעם', all: true, options: Object.keys(META.flavors).filter((k) => pool.some((r) => r.flavor[k] >= 2)).map((k) => [k, META.flavors[k]]) },
+  { key: 'diet', label: 'תזונה', all: true, options: present(uniq(pool.flatMap((r) => r.diet)), diets).map((d) => [d, d]) },
+  { key: 'time', label: 'זמן', single: true, options: TIMES.filter(([t]) => { const n = pool.filter((r) => totalTime(r) <= t).length; return n > 0 && n < pool.length; }).map(([t, l]) => [String(t), l]) },
+].filter((f) => f.options.length > (f.key === 'time' ? 0 : 1));
 
 const pantryIds = uniq(pool.flatMap((r) => ids(r)));
 const cats = uniq(pantryIds.map((id) => ING[id].cat));
+const familyTitle = (r) => META.families[r.family].title;
+const dietTag = (r) => (r.diet.includes('טבעוני') ? 'טבעוני' : r.diet.includes('צמחוני') ? 'צמחוני' : null);
 
 const data = {
+  flat: !family,
+  filters: filters.map((f) => ({ key: f.key, all: !!f.all, single: !!f.single })),
   recipes: pool.map((r) => ({
     slug: r.slug,
     type: r.type,
     tradition: r.tradition,
+    region: regionOf(r),
+    diet: r.diet,
+    time: totalTime(r),
     flavor: r.flavor,
     core: coreIds(r),
-    text: [r.title, r.tradition, r.country, ...r.ingredients.flatMap((l) => [ING[l.id].he, ...(ING[l.id].aliases ?? [])])]
+    text: [r.title, r.tradition, r.country, familyTitle(r), ...r.ingredients.flatMap((l) => [ING[l.id].he, ...(ING[l.id].aliases ?? [])])]
       .join(' ')
       .toLowerCase(),
   })),
@@ -46,29 +70,25 @@ const data = {
 ---
 <section class="finder" id="finder">
   <div class="finder-panel">
-    <input type="search" id="f-q" placeholder="חיפוש לפי שם, מסורת או מרכיב" aria-label="חיפוש מרקים" />
-    {types.length > 1 && (
-      <div class="filter-row">
-        <span>סוג</span>
-        <div class="chips">
-          {types.map((t) => <button class="chip" type="button" data-filter="type" data-value={t} aria-pressed="false">{META.types[t]}</button>)}
-        </div>
-      </div>
-    )}
-    {traditions.length > 1 && (
-      <div class="filter-row">
-        <span>מסורת</span>
-        <div class="chips">
-          {traditions.map((t) => <button class="chip" type="button" data-filter="tradition" data-value={t} aria-pressed="false">{t}</button>)}
-        </div>
-      </div>
-    )}
-    {flavors.length > 0 && (
-      <div class="filter-row">
-        <span>טעם</span>
-        <div class="chips">
-          {flavors.map((f) => <button class="chip" type="button" data-filter="flavor" data-value={f} aria-pressed="false">{META.flavors[f]}</button>)}
-        </div>
+    <div class="finder-top">
+      <input type="search" id="f-q" placeholder="חיפוש מרק או מרכיב" aria-label="חיפוש מרקים" />
+      {filters.length > 0 && (
+        <button class="btn filter-toggle" type="button" id="f-toggle" aria-expanded="false" aria-controls="f-filters">סינון <span id="f-count"></span></button>
+      )}
+    </div>
+    {filters.length > 0 && (
+      <div class="filters" id="f-filters">
+        {filters.map((f) => (
+          <div class="filter-row">
+            <span>{f.label}</span>
+            <div class="chips">
+              {f.options.map(([value, label]) => (
+                <button class:list={['chip', { herb: f.key === 'diet' }]} type="button" data-filter={f.key} data-value={value} aria-pressed="false">{label}</button>
+              ))}
+            </div>
+          </div>
+        ))}
+        <p class="filters-foot" id="f-foot" hidden><button class="linkbtn" type="button" data-reset>ניקוי הסינונים</button></p>
       </div>
     )}
     <details class="pantry" id="f-pantry">
@@ -106,17 +126,20 @@ const data = {
   <div class="groups">
     {groups.map((g) => (
       <section class="group" data-group={g.key}>
-        <h2>
-          {g.href ? <a href={g.href}>{g.title}</a> : g.title}
-          <small>{g.items.length === 1 ? 'מתכון אחד' : `${g.items.length} ${g.compare ? 'גרסאות' : 'מתכונים'}`}{g.href && g.compare && g.items.length > 1 && <> · <a href={g.href}>השוואה מלאה</a></>}</small>
-        </h2>
+        {g.title && (
+          <h2>
+            {g.title}
+            <small>{g.items.length === 1 ? 'מתכון אחד' : `${g.items.length} ${g.compare ? 'גרסאות' : 'מתכונים'}`}</small>
+          </h2>
+        )}
         <div class="cards">
           {g.items.map((r) => (
             <a class="card" href={link(`/recipes/${r.slug}/`)} data-slug={r.slug}>
               <h3>{r.title}</h3>
               <div class="tags">
                 <span class="tag">{r.tradition}</span>
-                <span class="tag herb">{META.types[r.type]}</span>
+                <span class="tag herb">{family ? META.types[r.type] : familyTitle(r)}</span>
+                {dietTag(r) && <span class="tag herb">{dietTag(r)}</span>}
                 {topFlavors(r).slice(0, 2).map((f) => <span class="tag plain">{META.flavors[f]}</span>)}
                 <span class="tag plain">{fmtTime(totalTime(r))}</span>
               </div>
@@ -128,7 +151,7 @@ const data = {
       </section>
     ))}
   </div>
-  <p id="f-empty" hidden>לא נמצא מרק שמתאים לכל הסינונים. <button class="linkbtn" type="button" id="f-reset">איפוס הסינונים</button></p>
+  <p id="f-empty" hidden>לא נמצא מרק שמתאים לכל הסינונים. <button class="linkbtn" type="button" data-reset>איפוס הסינונים</button></p>
   <script type="application/json" id="f-data" set:html={JSON.stringify(data)} />
 </section>
 
@@ -139,15 +162,20 @@ const data = {
     const $ = (id) => document.getElementById(id);
     const q = $('f-q');
     const miss = $('f-miss');
+    const toggleBtn = $('f-toggle');
     const STORE = 'soup-pantry';
+    const KEYS = data.filters.map((f) => f.key);
+    const FILTER = Object.fromEntries(data.filters.map((f) => [f.key, f]));
 
-    const state = { q: '', type: new Set(), tradition: new Set(), flavor: new Set(), have: new Set(), miss: '' };
+    const state = { q: '', have: new Set(), miss: '' };
+    for (const key of KEYS) state[key] = new Set();
 
     // Initial state: filters from the URL, pantry from the URL or the last visit.
     const params = new URLSearchParams(location.search);
     const list = (key) => (params.get(key) ?? '').split(',').filter(Boolean);
     state.q = params.get('q') ?? '';
-    for (const key of ['type', 'tradition', 'flavor']) state[key] = new Set(list(key));
+    const known = (key, v) => root.querySelector(`[data-filter="${key}"][data-value="${CSS.escape(v)}"]`);
+    for (const key of KEYS) state[key] = new Set(list(key).filter((v) => known(key, v)));
     state.miss = params.get('miss') ?? '';
     let saved = [];
     try { saved = JSON.parse(localStorage.getItem(STORE) ?? '[]'); } catch {}
@@ -161,7 +189,19 @@ const data = {
         if (sub) swaps.push([id, sub]);
         else missing.push(id);
       }
-      return { have, swaps, missing, total: r.core.length, score: (have.length + swaps.length) / r.core.length };
+      return { have, swaps, missing, total: r.core.length, score: r.core.length ? (have.length + swaps.length) / r.core.length : 1 };
+    }
+
+    // Does a recipe pass one filter? "all" filters need every chosen value, the rest any of them.
+    function passes(r, key) {
+      const chosen = state[key];
+      if (!chosen.size) return true;
+      const test = {
+        flavor: (v) => r.flavor[v] >= 2,
+        diet: (v) => r.diet.includes(v),
+        time: (v) => r.time <= Number(v),
+      }[key] ?? ((v) => r[key] === v);
+      return FILTER[key].all ? [...chosen].every(test) : [...chosen].some(test);
     }
 
     function render() {
@@ -175,9 +215,7 @@ const data = {
         const m = match(r);
         const ok =
           words.every((w) => r.text.includes(w)) &&
-          (!state.type.size || state.type.has(r.type)) &&
-          (!state.tradition.size || state.tradition.has(r.tradition)) &&
-          [...state.flavor].every((f) => r.flavor[f] >= 2) &&
+          KEYS.every((key) => passes(r, key)) &&
           (!usePantry || state.miss === '' || m.missing.length <= Number(state.miss));
         card.hidden = !ok;
         if (ok) shown++;
@@ -203,12 +241,15 @@ const data = {
         group.style.order = usePantry ? String(1000 - Math.round(best * 1000)) : '';
       }
 
+      const active = KEYS.reduce((n, key) => n + state[key].size, 0);
       $('f-empty').hidden = shown > 0;
-      const filtered = shown < data.recipes.length;
+      const total = data.recipes.length;
       $('f-status').textContent = usePantry
         ? `${shown} מרקים, מהקרוב ביותר למה שיש לך בבית`
-        : filtered ? `${shown} מתוך ${data.recipes.length} מרקים` : '';
+        : shown < total ? `${shown} מתוך ${total} מרקים` : data.flat ? `${total} מרקים` : '';
       $('f-pantry-count').textContent = usePantry ? `(${state.have.size} מסומנים)` : '';
+      if (toggleBtn) $('f-count').textContent = active ? `(${active})` : '';
+      if ($('f-foot')) $('f-foot').hidden = !active;
 
       for (const b of root.querySelectorAll('[data-filter]')) b.setAttribute('aria-pressed', String(state[b.dataset.filter].has(b.dataset.value)));
       for (const b of root.querySelectorAll('[data-have]')) b.setAttribute('aria-pressed', String(state.have.has(b.dataset.have)));
@@ -216,24 +257,36 @@ const data = {
       // Keep the URL shareable and remember the pantry for next time.
       const out = new URLSearchParams();
       if (state.q) out.set('q', state.q);
-      for (const key of ['type', 'tradition', 'flavor', 'have']) if (state[key].size) out.set(key, [...state[key]].join(','));
+      for (const key of [...KEYS, 'have']) if (state[key].size) out.set(key, [...state[key]].join(','));
       if (state.miss) out.set('miss', state.miss);
       const qs = out.toString();
       history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
       try { localStorage.setItem(STORE, JSON.stringify([...state.have])); } catch {}
     }
 
-    const toggle = (set, value) => (set.has(value) ? set.delete(value) : set.add(value));
+    function toggle(key, value) {
+      const set = state[key];
+      if (set.has(value)) set.delete(value);
+      else {
+        if (FILTER[key]?.single) set.clear();
+        set.add(value);
+      }
+    }
     root.addEventListener('click', (e) => {
       const b = e.target.closest('button');
       if (!b) return;
-      if (b.dataset.filter) toggle(state[b.dataset.filter], b.dataset.value);
-      else if (b.dataset.have) toggle(state.have, b.dataset.have);
+      if (b.dataset.filter) toggle(b.dataset.filter, b.dataset.value);
+      else if (b.dataset.have) toggle('have', b.dataset.have);
       else if (b.id === 'f-clear-pantry') state.have.clear();
-      else if (b.id === 'f-reset') {
+      else if (b.id === 'f-toggle') {
+        const open = !root.classList.contains('open');
+        root.classList.toggle('open', open);
+        b.setAttribute('aria-expanded', String(open));
+        return;
+      } else if (b.hasAttribute('data-reset')) {
         state.q = q.value = '';
         state.miss = miss.value = '';
-        for (const key of ['type', 'tradition', 'flavor']) state[key].clear();
+        for (const key of KEYS) state[key].clear();
       } else return;
       render();
     });
@@ -243,7 +296,8 @@ const data = {
     q.value = state.q;
     miss.value = state.miss;
     // A remembered pantry changes the results, so never leave it hidden in a closed panel.
-    if (state.have.size) $('f-pantry').open = true;
+    if (state.have.size || params.has('pantry')) $('f-pantry').open = true;
+    if (params.has('pantry')) $('f-pantry').scrollIntoView({ block: 'start' });
     render();
   }
 </script>

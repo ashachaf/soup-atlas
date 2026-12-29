@@ -94,7 +94,20 @@ for (const [key, f] of Object.entries(META.families)) {
   const refs = recipes.filter((r) => r.family === key && r.reference);
   if (refs.length > 1) problems.push(`family ${key}: ${refs.length} reference versions (max 1)`);
   for (const k of ['title', 'intro', 'kind']) if (!f[k]) problems.push(`family ${key}: missing "${k}"`);
+  // Soup families sit on one of the home page's shelves.
+  const shelves = new Set(META.shelves.map((s) => s.key));
+  if (f.kind === 'soup' && !shelves.has(f.shelf)) problems.push(`family ${key}: "shelf" must be one of ${[...shelves].join(', ')}`);
 }
+
+// Every soup's tradition belongs to a region, so the region filter on the soups page finds it.
+const regionOf = new Map(META.regions.flatMap((g) => g.traditions.map((t) => [t, g.title])));
+for (const r of recipes) {
+  if (META.families[r.family]?.kind === 'soup' && !regionOf.has(r.tradition))
+    bad(r, `tradition "${r.tradition}" is in no region; add it to "regions" in meta.json`);
+}
+
+// Featured soups on the home page.
+for (const s of META.featured ?? []) if (!slugs.has(s)) problems.push(`featured: unknown recipe "${s}"`);
 
 // Ingredient dictionary.
 for (const [id, i] of Object.entries(ING)) {

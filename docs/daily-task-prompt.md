@@ -10,7 +10,8 @@ Your task message names two things: the **roadmap** file to work from and the **
    - Find at least two real recipe pages online with web search. Prefer one Israeli Hebrew source where one exists. Check that each URL loads.
    - Write `src/data/recipes/<slug>.json` in Hebrew, exactly following the guide: fields, flavor scale, character, core/optional/garnish roles, step style, tips, sources. Write in your own words; never copy text from a source.
    - Add any missing ingredient to `src/data/ingredients.json` first.
-   - If the item's family doesn't exist yet in `src/data/meta.json`, add it together with this first recipe, inserted before `"stocks"`. Use the slug, title and kind from the roadmap heading, and a one-sentence `intro` in the style of the existing ones. The first soup of a family gets `"reference": true`.
+   - If the item's family doesn't exist yet in `src/data/meta.json`, add it together with this first recipe, inserted before `"stocks"`. Use the slug, title and kind from the roadmap heading, and a one-sentence `intro` in the style of the existing ones. A soup family also needs a `shelf`, the home page section it appears in: use the shelf the roadmap heading gives, or else pick from `shelves` in meta.json (`meat` for chicken, meat and fish, `legumes`, `veg`, or `style` for groupings like cold or Asian soups).
+   - If a recipe's `tradition` is new, add it to the right group in `regions` in meta.json, or the check fails. The first soup of a family gets `"reference": true`.
    - Use `alsoIn` or a different `family` where the roadmap says so, and follow any extra rules at the top of your roadmap.
    - If an item can't get two decent sources, mark it `- [-]` in the roadmap with a short reason and take the next unchecked item instead.
 

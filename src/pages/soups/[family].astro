@@ -29,7 +29,7 @@ const ld = {
 <Base title={compare && members.length > 1 ? `${info.title}: ${count} והשוואה ביניהן` : info.title} description={info.intro} doodles={members.flatMap((r) => r.ingredients.map((l) => l.id))}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(crumbs)} />
-  <p class="crumbs"><a href={link('/')}>כל המרקים</a> ‹ {info.title}</p>
+  <p class="crumbs"><a href={link('/')}>דף הבית</a> ‹ {info.kind === 'soup' ? <><a href={link('/soups/')}>מרקים</a> ‹ </> : null}{info.title}</p>
   <h1>{info.title}</h1>
   <p class="lead">{info.intro}</p>
 

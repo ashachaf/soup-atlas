@@ -32,7 +32,7 @@ Each page must be cookable on its own, at the stove, on a phone. Never write "ma
   - **Foreign name**: write `name: what it is`, e.g. `גונדי: מרק עוף פרסי עם כופתאות חומוס`. People search for both parts.
   - **Length**: up to about 45 characters.
 - **`short`**: one or two words for tables and lists, e.g. `תימני`, `פו גא`. Leave out the family name.
-- **`country`** and **`tradition`**: country in Hebrew (`ישראל`, `יוון`). Tradition is the community or cuisine (`אשכנזי`, `תימני`, `פרסי`). Reuse existing spellings; see the list in section 6.
+- **`country`** and **`tradition`**: country in Hebrew (`ישראל`, `יוון`). Tradition is the community or cuisine (`אשכנזי`, `תימני`, `פרסי`). Reuse existing spellings; see the list in section 6. Every soup tradition must also appear in one of the `regions` in `src/data/meta.json`, which drive the region filter on the soups page; add a new tradition to the right region.
 - **`scope`**: `local` if it is commonly cooked in Israeli homes, `world` otherwise. It decides which group the version appears in on the family page.
 - **`reference`**: `true` on one recipe per family only, the version the others are compared against. Usually the most common home version.
 
