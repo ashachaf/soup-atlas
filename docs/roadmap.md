@@ -64,6 +64,31 @@ Four families built around one vegetable each. **Every soup in this section must
 - [x] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
 - [ ] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
 
+## מרק תירס — `corn-soup` (soup, shelf `veg`)
+- [ ] מרק תירס קרמי — `cream-of-corn-soup`, local, Israeli (reference)
+- [ ] סופה דה אלוטה: מרק תירס מקסיקני — `sopa-de-elote`, world, Mexican
+- [ ] צ'אודר תירס — `corn-chowder`, world, American
+- [ ] מרק תירס וביצה סיני — `chinese-corn-egg-drop-soup`, world, Chinese (also in `asian-soup`)
+
+## Stocks and add-ons
+
+Add-ons go in the existing `addons` family (kind `addon`, no `character`, no flavor comparison). Each one gets a `goesWith` list of the existing soups it suits, at least two; the soup pages show matching add-ons automatically, so don't edit the soups. Stocks go in `stocks`; when you add one, give its matching ingredient in `ingredients.json` a `recipe` link to it, adding the ingredient if it doesn't exist.
+
+### ציר — `stocks` (stock)
+- [ ] ציר ירקות — `vegetable-stock`, local, Israeli (ingredient `vegetable-stock`; the vegetarian soups that use water or stock can mention it in a tip)
+
+### תוספות למרק — `addons` (addon)
+- [ ] קרפלך: כיסוני בשר — `kreplach`, local, Ashkenazi (goes with chicken soup)
+- [ ] שקדי מרק ביתיים — `mandlen`, local, Ashkenazi (goes with chicken and vegetable soups)
+- [ ] קרוטונים — `croutons`, world, French (goes with French onion, tomato, garlic and cream soups)
+- [ ] נוקדלי: כופתאות ביצה הונגריות — `nokedli`, local, Hungarian (goes with goulash and beef soups)
+- [ ] ביצת ראמן מושרית — `ajitama`, world, Japanese (goes with ramen and the Asian noodle soups)
+- [ ] סחוג ירוק — `schug-for-soup`, local, Yemenite (goes with Yemenite chicken and beef soups and marag; ingredient `schug` gets a `recipe` link)
+- [ ] חוואייג' למרק — `hawaij-for-soup`, local, Yemenite (the spice blend; ingredient `hawaij` gets a `recipe` link)
+- [ ] שמן צ'ילי — `chili-oil`, world, Chinese (goes with wonton, hot and sour, Taiwanese beef noodle soup)
+- [ ] בצל מטוגן פריך — `crispy-fried-onions`, local, Israeli (goes with lentil and bean soups, laksa)
+- [ ] פיסטו: רוטב בזיליקום פרובנסלי — `pistou`, world, French (goes with minestrone and vegetable soups)
+
 ## מרק שעועית וקטניות — `bean-soup` (soup, shelf `legumes`)
 - [ ] מרק שעועית לבנה — `white-bean-soup`, local, Balkan/Turkish (reference)
 - [ ] פסולדה: מרק שעועית יווני — `fasolada`, world, Greek
