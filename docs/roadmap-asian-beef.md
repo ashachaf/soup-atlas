@@ -27,5 +27,5 @@ A second list, worked by its own daily task: beef stock, the soups built on it, 
 - [x] מרק וונטון — `wonton-soup`, world, Chinese
 - [x] טום יאם — `tom-yum`, world, Thai
 - [x] לקסה — `laksa`, world, Malaysian
-- [ ] סולונגטאנג: מרק עצמות בקר קוריאני — `seolleongtang`, world, Korean (also in `beef-soup`)
-- [ ] קימצ'י ג'יגה — `kimchi-jjigae`, world, Korean
+- [x] סולונגטאנג: מרק עצמות בקר קוריאני — `seolleongtang`, world, Korean (also in `beef-soup`)
+- [x] קימצ'י ג'יגה — `kimchi-jjigae`, world, Korean
