@@ -122,7 +122,7 @@ const ld = {
 
   {d && (
     <section class="other">
-      <h2>במה הגרסה הזו שונה מ<a href={link(`/recipes/${ref.slug}/`)}>{ref.short}</a></h2>
+      <h2>במה הגרסה הזו שונה מ<a href={link(`/recipes/${ref.slug}/`)}>{ref.title}</a></h2>
       {d.added.length > 0 && <p class="plus"><strong>נוסף:</strong> {d.added.map(he).join(', ')}</p>}
       {d.removed.length > 0 && <p class="minus"><strong>יורד:</strong> {d.removed.map(he).join(', ')}</p>}
     </section>

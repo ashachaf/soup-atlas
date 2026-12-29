@@ -29,10 +29,14 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 - [x] קובה סלק — `kubbeh-selek`, local, Kurdish
 - [x] קובה במיה — `kubbeh-bamia`, local, Iraqi
 
+## מרק בצל — `onion-soup` (soup, shelf veg)
+- [x] מרק בצל צרפתי — `french-onion-soup`, world, French (reference)
+- [ ] מרק בצל ובירה — `onion-beer-soup`, world, German
+- [ ] סופה דה סבויה: מרק בצל ספרדי — `sopa-de-cebolla`, world, Spanish
+
 ## מרק ירקות — `vegetable-soup` (soup)
 - [x] מרק ירקות ביתי — `israeli-vegetable-soup`, local, Israeli (reference)
 - [x] מינסטרונה — `minestrone`, world, Italian
-- [x] מרק בצל צרפתי — `french-onion-soup`, world, French
 - [x] שצ'י: מרק כרוב רוסי — `shchi`, local, Russian
 - [x] בורשט — `borscht`, local, Ukrainian/Russian
 
