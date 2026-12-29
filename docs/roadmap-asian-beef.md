@@ -29,3 +29,21 @@ A second list, worked by its own daily task: beef stock, the soups built on it, 
 - [x] לקסה — `laksa`, world, Malaysian
 - [x] סולונגטאנג: מרק עצמות בקר קוריאני — `seolleongtang`, world, Korean (also in `beef-soup`)
 - [x] קימצ'י ג'יגה — `kimchi-jjigae`, world, Korean
+
+## More Asian soups — `asian-soup` (soup)
+Write each one the way it's made in its home country, with pork, seafood or fish sauce where the original has them, and put the kosher swap in a `גרסה כשרה:` tip.
+- [ ] טונג'ירו: מרק מיסו עם חזיר וירקות שורש — `tonjiru`, world, Japanese
+- [ ] יוקגאג'אנג: מרק בקר חריף קוריאני — `yukgaejang`, world, Korean (also in `beef-soup`)
+- [ ] בון בו הואה: מרק אטריות בקר חריף — `bun-bo-hue`, world, Vietnamese (also in `beef-soup`)
+- [ ] סינינגאנג: מרק חמוץ פיליפיני עם תמרינדי — `sinigang`, world, Filipino
+- [ ] סוטו איאם: מרק עוף אינדונזי בכורכום — `soto-ayam`, world, Indonesian (family `chicken-soup`, also in `asian-soup`)
+- [ ] מרק אטריות בקר מלנז'ואו — `lanzhou-beef-noodle-soup`, world, Chinese (also in `beef-soup`)
+- [ ] קאו סוי: מרק קארי ואטריות מצפון תאילנד — `khao-soi`, world, Thai
+- [ ] מיוקגוק: מרק אצות קוריאני — `miyeokguk`, world, Korean (also in `beef-soup`)
+- [ ] ראסאם: מרק עגבניות ותמרינדי מדרום הודו — `rasam`, world, Indian
+- [ ] באק קוט טה: מרק צלעות ותבלינים — `bak-kut-teh`, world, Malaysian
+- [ ] קאנה צ'ואה: מרק דג חמוץ וייטנאמי — `canh-chua`, world, Vietnamese
+- [ ] סונדובו ג'יגה: תבשיל טופו רך חריף — `sundubu-jjigae`, world, Korean
+- [ ] בולאלו: מרק עצם מח פיליפיני — `bulalo`, world, Filipino (also in `beef-soup`)
+- [ ] מרק אודון קיטסונה — `kitsune-udon`, world, Japanese
+- [ ] מוליגטוני: מרק עדשים וקארי אנגלו־הודי — `mulligatawny`, world, Indian (also in `lentil-soup`)
