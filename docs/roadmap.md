@@ -79,6 +79,7 @@ Add-ons go in the existing `addons` family (kind `addon`, no `character`, no fla
 
 ### תוספות למרק — `addons` (addon)
 - [ ] קרפלך: כיסוני בשר — `kreplach`, local, Ashkenazi (goes with chicken soup)
+- [ ] קציצות עוף למרק — `chicken-meatballs`, local, Israeli (goes with chicken soup, vegetable soup and the Yemenite chicken soup; ingredient `ground-chicken`; `seeAlso` gondi, the Persian soup built on chicken dumplings)
 - [ ] שקדי מרק ביתיים — `mandlen`, local, Ashkenazi (goes with chicken and vegetable soups)
 - [ ] קרוטונים — `croutons`, world, French (goes with French onion, tomato, garlic and cream soups)
 - [ ] נוקדלי: כופתאות ביצה הונגריות — `nokedli`, local, Hungarian (goes with goulash and beef soups)
