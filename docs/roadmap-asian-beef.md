@@ -32,11 +32,11 @@ A second list, worked by its own daily task: beef stock, the soups built on it, 
 
 ## More Asian soups — `asian-soup` (soup)
 Write each one the way it's made in its home country, with pork, seafood or fish sauce where the original has them, and put the kosher swap in a `גרסה כשרה:` tip.
-- [ ] טונג'ירו: מרק מיסו עם חזיר וירקות שורש — `tonjiru`, world, Japanese
-- [ ] יוקגאג'אנג: מרק בקר חריף קוריאני — `yukgaejang`, world, Korean (also in `beef-soup`)
-- [ ] בון בו הואה: מרק אטריות בקר חריף — `bun-bo-hue`, world, Vietnamese (also in `beef-soup`)
-- [ ] סינינגאנג: מרק חמוץ פיליפיני עם תמרינדי — `sinigang`, world, Filipino
-- [ ] סוטו איאם: מרק עוף אינדונזי בכורכום — `soto-ayam`, world, Indonesian (family `chicken-soup`, also in `asian-soup`)
+- [x] טונג'ירו: מרק מיסו עם חזיר וירקות שורש — `tonjiru`, world, Japanese
+- [x] יוקגאג'אנג: מרק בקר חריף קוריאני — `yukgaejang`, world, Korean (also in `beef-soup`)
+- [x] בון בו הואה: מרק אטריות בקר חריף — `bun-bo-hue`, world, Vietnamese (also in `beef-soup`)
+- [x] סינינגאנג: מרק חמוץ פיליפיני עם תמרינדי — `sinigang`, world, Filipino
+- [x] סוטו איאם: מרק עוף אינדונזי בכורכום — `soto-ayam`, world, Indonesian (family `chicken-soup`, also in `asian-soup`)
 - [ ] מרק אטריות בקר מלנז'ואו — `lanzhou-beef-noodle-soup`, world, Chinese (also in `beef-soup`)
 - [ ] קאו סוי: מרק קארי ואטריות מצפון תאילנד — `khao-soi`, world, Thai
 - [ ] מיוקגוק: מרק אצות קוריאני — `miyeokguk`, world, Korean (also in `beef-soup`)
