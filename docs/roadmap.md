@@ -81,7 +81,12 @@ Four families built around one vegetable each. **Every soup in this section must
 Add-ons go in the existing `addons` family (kind `addon`, no `character`, no flavor comparison). Each one gets a `goesWith` list of the existing soups it suits, at least two; the soup pages show matching add-ons automatically, so don't edit the soups. Stocks go in `stocks`; when you add one, give its matching ingredient in `ingredients.json` a `recipe` link to it, adding the ingredient if it doesn't exist.
 
 ### ציר — `stocks` (stock)
+The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock gets a tip naming 2–3 existing soups that use it.
 - [ ] ציר ירקות — `vegetable-stock`, local, Israeli (ingredient `vegetable-stock`; the vegetarian soups that use water or stock can mention it in a tip)
+- [ ] ציר ירקות קלוי כהה — `roasted-vegetable-stock`, local, Israeli (vegan; deep and brown, the kosher and vegetarian swap for beef stock in French onion soup and other dark soups; ingredient `roasted-vegetable-stock`, `subs` `vegetable-stock`)
+- [ ] ציר פטריות — `mushroom-stock`, local, Israeli (vegan; dried porcini or shiitake with onion and thyme; ingredient `mushroom-stock`, `subs` `vegetable-stock`; good for the mushroom and barley soups)
+- [ ] דאשי קומבו ושיטאקי: דאשי טבעוני — `kombu-shiitake-dashi`, world, Japanese (vegan; no bonito; ingredient `kombu-shiitake-dashi`, `subs` `dashi`; `seeAlso` dashi; for miso soup and udon without fish)
+- [ ] ציר דגים — `fish-stock`, local, Israeli (from white-fish heads and bones; ingredient `fish-stock`; for the fish soups below)
 
 ### תוספות למרק — `addons` (addon)
 - [ ] קרפלך: כיסוני בשר — `kreplach`, local, Ashkenazi (goes with chicken soup)
