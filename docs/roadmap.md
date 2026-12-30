@@ -104,7 +104,7 @@ The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock
 - [ ] קרוטון גבינה מוזהב — `cheese-croutes`, world, French (the bread and melted cheese from French onion soup; goes with the onion soups, aigo boulido and cesnecka)
 - [ ] צלחת ירק לפו — `pho-herb-plate`, world, Vietnamese (bean sprouts, Thai basil, lime and chili served beside the bowl; goes with pho bo, pho ga, bun bo hue, soto ayam and laksa)
 - [ ] חילבה — `hilbeh`, local, Yemenite (from the Yemenite soups; goes with Yemenite chicken and beef soups and marag; ingredient `hilbeh` gets a `recipe` link)
-- [ ] חמאת פפריקה — `paprika-butter`, world, Turkish (the sizzling spiced butter on mercimek; goes with mercimek, red lentil soup, yayla-style and bean soups)
+- [ ] חמאת פפריקה — `paprika-butter`, world, Turkish (the sizzling spiced butter on mercimek; goes with mercimek, red lentil soup, harira and the bean soups)
 - [ ] גרעיני דלעת קלויים ומתובלים — `toasted-pumpkin-seeds`, local, Israeli (from the pumpkin soups; goes with the pumpkin, carrot and cream soups; ingredient `pumpkin-seeds` gets a `recipe` link)
 - [ ] סמבל אולק — `sambal`, world, Indonesian (the chili paste beside soto ayam; goes with soto ayam, laksa and tom yum; ingredient `sambal` gets a `recipe` link)
 - [ ] כופתאות קובה סולת — `kubbeh-dumplings`, local, Kurdish/Iraqi (the kubbeh on their own, to add to any soup; goes with the three kubbeh soups and the Israeli vegetable soup; `seeAlso` kneidlach)
