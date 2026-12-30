@@ -78,7 +78,7 @@ Four families built around one vegetable each. **Every soup in this section must
 
 ## Stocks and add-ons
 
-Add-ons go in the existing `addons` family (kind `addon`, no `character`, no flavor comparison). Each one gets a `goesWith` list of the existing soups it suits, at least two; the soup pages show matching add-ons automatically, so don't edit the soups. Stocks go in `stocks`; when you add one, give its matching ingredient in `ingredients.json` a `recipe` link to it, adding the ingredient if it doesn't exist.
+Many add-ons come from what a soup on the site is served with (tortilla strips, hilbeh, sambal). Write the add-on as its own recipe and, when a soup already lists it as an ingredient, give that ingredient in `ingredients.json` a `recipe` link to the add-on, adding the ingredient if needed. Add-ons go in the existing `addons` family (kind `addon`, no `character`, no flavor comparison). Each one gets a `goesWith` list of the existing soups it suits, at least two; the soup pages show matching add-ons automatically, so don't edit the soups. Stocks go in `stocks`; when you add one, give its matching ingredient in `ingredients.json` a `recipe` link to it, adding the ingredient if it doesn't exist.
 
 ### ציר — `stocks` (stock)
 The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock gets a tip naming 2–3 existing soups that use it.
@@ -100,6 +100,14 @@ The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock
 - [ ] שמן צ'ילי — `chili-oil`, world, Chinese (goes with wonton, hot and sour, Taiwanese beef noodle soup)
 - [ ] בצל מטוגן פריך — `crispy-fried-onions`, local, Israeli (goes with lentil and bean soups, laksa)
 - [ ] פיסטו: רוטב בזיליקום פרובנסלי — `pistou`, world, French (goes with minestrone and vegetable soups)
+- [ ] רצועות טורטיה פריכות — `tortilla-strips`, world, Mexican (from sopa de tortilla; goes with sopa de tortilla, sopa de lima, ajiaco and caldo de pollo)
+- [ ] קרוטון גבינה מוזהב — `cheese-croutes`, world, French (the bread and melted cheese from French onion soup; goes with the onion soups, aigo boulido and cesnecka)
+- [ ] צלחת ירק לפו — `pho-herb-plate`, world, Vietnamese (bean sprouts, Thai basil, lime and chili served beside the bowl; goes with pho bo, pho ga, bun bo hue, soto ayam and laksa)
+- [ ] חילבה — `hilbeh`, local, Yemenite (from the Yemenite soups; goes with Yemenite chicken and beef soups and marag; ingredient `hilbeh` gets a `recipe` link)
+- [ ] חמאת פפריקה — `paprika-butter`, world, Turkish (the sizzling spiced butter on mercimek; goes with mercimek, red lentil soup, yayla-style and bean soups)
+- [ ] גרעיני דלעת קלויים ומתובלים — `toasted-pumpkin-seeds`, local, Israeli (from the pumpkin soups; goes with the pumpkin, carrot and cream soups; ingredient `pumpkin-seeds` gets a `recipe` link)
+- [ ] סמבל אולק — `sambal`, world, Indonesian (the chili paste beside soto ayam; goes with soto ayam, laksa and tom yum; ingredient `sambal` gets a `recipe` link)
+- [ ] כופתאות קובה סולת — `kubbeh-dumplings`, local, Kurdish/Iraqi (the kubbeh on their own, to add to any soup; goes with the three kubbeh soups and the Israeli vegetable soup; `seeAlso` kneidlach)
 
 ## מרק שעועית וקטניות — `bean-soup` (soup, shelf `legumes`)
 - [ ] מרק שעועית לבנה — `white-bean-soup`, local, Balkan/Turkish (reference)
