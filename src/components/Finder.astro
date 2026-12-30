@@ -66,6 +66,7 @@ const data = {
     time: totalTime(r),
     flavor: r.flavor,
     core: coreIds(r),
+    uses: ids(r),
     text: [r.title, r.tradition, r.country, familyTitle(r), ...r.ingredients.flatMap((l) => [ING[l.id].he, ...(ING[l.id].aliases ?? [])])]
       .join(' ')
       .toLowerCase(),
@@ -127,6 +128,7 @@ const data = {
     </details>
   </div>
 
+  <p class="pantry-note" id="f-pantry-note" hidden></p>
   <p class="status" id="f-status" aria-live="polite"></p>
 
   <div class="groups">
@@ -216,13 +218,24 @@ const data = {
       const name = (id) => data.ing[id]?.he ?? id;
       let shown = 0;
 
-      for (const r of data.recipes) {
-        const card = root.querySelector(`[data-slug="${r.slug}"]`);
+      // The pantry narrows the list to soups that use everything picked. When no soup uses all
+      // of it, the soups that use the most picked items are shown instead, with a note saying so.
+      const uses = (r, id) => r.uses.includes(id) || r.uses.some((u) => (data.ing[u]?.subs ?? []).includes(id));
+      const rows = data.recipes.map((r) => {
         const m = match(r);
-        const ok =
+        const used = [...state.have].filter((id) => uses(r, id));
+        const base =
           words.every((w) => r.text.includes(w)) &&
           KEYS.every((key) => passes(r, key)) &&
           (!usePantry || state.miss === '' || m.missing.length <= Number(state.miss));
+        return { r, m, used, base };
+      });
+      const target = usePantry ? Math.max(0, ...rows.filter((x) => x.base).map((x) => x.used.length)) : 0;
+      const full = usePantry && target === state.have.size;
+
+      for (const { r, m, used, base } of rows) {
+        const card = root.querySelector(`[data-slug="${r.slug}"]`);
+        const ok = base && (!usePantry || (target > 0 && used.length === target));
         card.hidden = !ok;
         if (ok) shown++;
         card.style.order = usePantry ? String(1000 - Math.round(m.score * 1000)) : '';
@@ -231,12 +244,22 @@ const data = {
         const box = card.querySelector('.match');
         box.hidden = !usePantry;
         if (usePantry) {
-          const parts = [`<b>יש לך ${m.have.length + m.swaps.length} מתוך ${m.total}</b>`];
+          const parts = [];
+          if (!full) parts.push(`<b>משתמש ב: ${used.map(name).join(', ')}</b>`);
+          parts.push(`<b>יש לך ${m.have.length + m.swaps.length} מתוך ${m.total}</b>`);
           if (m.missing.length) parts.push(`<span class="miss">חסר: ${m.missing.map(name).join(', ')}</span>`);
           else parts.push('אפשר להתחיל לבשל');
           if (m.swaps.length) parts.push(`החלפה: ${m.swaps.map(([a, b]) => `${name(b)} במקום ${name(a)}`).join(', ')}`);
           box.innerHTML = parts.join(' · ');
         }
+      }
+
+      const note = $('f-pantry-note');
+      note.hidden = !usePantry || full;
+      if (usePantry && !full) {
+        note.textContent = target > 0
+          ? `אין מרק שמשתמש בכל ${state.have.size} המרכיבים שסימנת. אלה ההתאמות הקרובות ביותר: מרקים שמשתמשים ב-${target} מהם.`
+          : 'אף מרק כאן לא משתמש במרכיבים שסימנת. אפשר לסמן מרכיבים אחרים או לנקות את הרשימה.';
       }
 
       // Hide empty groups; with a pantry, the group holding the best match comes first.
@@ -248,10 +271,10 @@ const data = {
       }
 
       const active = KEYS.reduce((n, key) => n + state[key].size, 0);
-      $('f-empty').hidden = shown > 0;
+      $('f-empty').hidden = shown > 0 || (usePantry && target === 0);
       const total = data.recipes.length;
       $('f-status').textContent = usePantry
-        ? `${shown} מרקים, מהקרוב ביותר למה שיש לך בבית`
+        ? shown ? `${shown} מרקים${full ? (state.have.size === 1 ? ' עם המרכיב שסימנת' : ' שמשתמשים בכל מה שסימנת') : ''}, מהקרוב ביותר למה שיש לך בבית` : ''
         : shown < total ? `${shown} מתוך ${total} מרקים` : data.flat ? `${total} מרקים` : '';
       $('f-pantry-count').textContent = usePantry ? `(${state.have.size} מסומנים)` : '';
       if (toggleBtn) $('f-count').textContent = active ? `(${active})` : '';
