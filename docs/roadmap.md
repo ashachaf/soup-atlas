@@ -31,22 +31,22 @@ Soups counted at the start of this list: 16 (15 chicken soups + pho ga).
 
 ## מרק בצל — `onion-soup` (soup, shelf veg)
 - [x] מרק בצל צרפתי — `french-onion-soup`, world, French (reference)
-- [ ] מרק בצל ובירה — `onion-beer-soup`, world, German
-- [ ] סופה דה סבויה: מרק בצל ספרדי — `sopa-de-cebolla`, world, Spanish
+- [x] מרק בצל ובירה — `onion-beer-soup`, world, German
+- [x] סופה דה סבויה: מרק בצל ספרדי — `sopa-de-cebolla`, world, Spanish
 
 ## מרק ירקות — `vegetable-soup` (soup)
 - [x] מרק ירקות ביתי — `israeli-vegetable-soup`, local, Israeli (reference)
 - [x] מינסטרונה — `minestrone`, world, Italian
 - [x] שצ'י: מרק כרוב רוסי — `shchi`, local, Russian
 - [x] בורשט — `borscht`, local, Ukrainian/Russian
-- [ ] קאלדו ורדה: מרק קייל ותפוחי אדמה פורטוגלי — `caldo-verde`, world, Portuguese (also in `potato-soup`)
+- [x] קאלדו ורדה: מרק קייל ותפוחי אדמה פורטוגלי — `caldo-verde`, world, Portuguese (also in `potato-soup`)
 
 ## מרק עגבניות — `tomato-soup` (soup)
 - [x] מרק עגבניות קלוי — `roasted-tomato-soup`, local, Israeli (reference)
 - [x] פאפה אל פומודורו — `pappa-al-pomodoro`, world, Italian
 - [x] גספאצ'ו — `gazpacho`, world, Spanish (also in `cold-soups`)
 - [x] סלמורחו — `salmorejo`, world, Spanish (also in `cold-soups`)
-- [ ] סופה דה טורטיה: מרק טורטיות מקסיקני — `sopa-de-tortilla`, world, Mexican
+- [x] סופה דה טורטיה: מרק טורטיות מקסיקני — `sopa-de-tortilla`, world, Mexican
 
 ## Vegetable soups for vegetarians
 
@@ -68,7 +68,7 @@ Four families built around one vegetable each. **Every soup in this section must
 
 ## מרק גזר — `carrot-soup` (soup)
 - [x] מרק גזר וג'ינג'ר — `carrot-ginger-soup`, local, Israeli (reference)
-- [ ] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
+- [x] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
 
 ## מרק תירס — `corn-soup` (soup, shelf `veg`)
 - [ ] מרק תירס קרמי — `cream-of-corn-soup`, local, Israeli (reference)
