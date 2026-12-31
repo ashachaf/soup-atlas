@@ -174,5 +174,17 @@
   "fried-onion": {"he": "בצל מטוגן", "aliases": ["בצל פריך"], "cat": "מזווה"},
   "sambal": {"he": "סמבל אולק", "aliases": ["סמבל"], "cat": "מזווה", "subs": ["schug"]},
   "poblano": {"he": "פלפל פובלאנו", "aliases": ["צ'ילי פובלאנו"], "cat": "ירקות", "subs": ["bell-pepper"]},
-  "bacon": {"he": "בייקון", "aliases": ["קותלי חזיר"], "cat": "בשר ועוף"}
+  "bacon": {"he": "בייקון", "aliases": ["קותלי חזיר"], "cat": "בשר ועוף"},
+  "chili-oil": {"he": "שמן צ'ילי", "aliases": ["שמן חריף"], "cat": "מזווה", "subs": ["chili-flakes"]},
+  "fennel-seed": {"he": "זרעי שומר", "aliases": ["שומר יבש"], "cat": "תבלינים"},
+  "licorice-root": {"he": "שורש ליקריץ", "aliases": ["ליקריץ", "שוש קירח"], "cat": "תבלינים"},
+  "egg-noodles": {"he": "אטריות ביצים טריות", "aliases": ["נודלס ביצים"], "cat": "מקרר", "subs": ["ramen-noodles"]},
+  "curry-powder": {"he": "אבקת קארי", "aliases": ["קארי"], "cat": "תבלינים", "subs": ["turmeric"]},
+  "curry-leaves": {"he": "עלי קארי", "cat": "עשבי תיבול"},
+  "mustard-seeds": {"he": "זרעי חרדל", "aliases": ["חרדל שחור"], "cat": "תבלינים"},
+  "fenugreek-seeds": {"he": "זרעי חילבה", "aliases": ["גרגרי חילבה"], "cat": "תבלינים"},
+  "asafoetida": {"he": "אסאפטידה", "aliases": ["הינג"], "cat": "תבלינים"},
+  "dried-chili": {"he": "צ'ילי יבש", "aliases": ["פלפל חריף יבש"], "cat": "תבלינים", "subs": ["chili-flakes"]},
+  "dang-gui": {"he": "שורש אנג'ליקה סינית", "aliases": ["דאנג גוויי", "dang gui"], "cat": "תבלינים"},
+  "oyster-sauce": {"he": "רוטב צדפות", "cat": "מזווה", "subs": ["soy-sauce"]}
 }

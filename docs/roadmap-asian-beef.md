@@ -37,11 +37,11 @@ Write each one the way it's made in its home country, with pork, seafood or fish
 - [x] בון בו הואה: מרק אטריות בקר חריף — `bun-bo-hue`, world, Vietnamese (also in `beef-soup`)
 - [x] סינינגאנג: מרק חמוץ פיליפיני עם תמרינדי — `sinigang`, world, Filipino
 - [x] סוטו איאם: מרק עוף אינדונזי בכורכום — `soto-ayam`, world, Indonesian (family `chicken-soup`, also in `asian-soup`)
-- [ ] מרק אטריות בקר מלנז'ואו — `lanzhou-beef-noodle-soup`, world, Chinese (also in `beef-soup`)
-- [ ] קאו סוי: מרק קארי ואטריות מצפון תאילנד — `khao-soi`, world, Thai
-- [ ] מיוקגוק: מרק אצות קוריאני — `miyeokguk`, world, Korean (also in `beef-soup`)
-- [ ] ראסאם: מרק עגבניות ותמרינדי מדרום הודו — `rasam`, world, Indian
-- [ ] באק קוט טה: מרק צלעות ותבלינים — `bak-kut-teh`, world, Malaysian
+- [x] מרק אטריות בקר מלנז'ואו — `lanzhou-beef-noodle-soup`, world, Chinese (also in `beef-soup`)
+- [x] קאו סוי: מרק קארי ואטריות מצפון תאילנד — `khao-soi`, world, Thai
+- [x] מיוקגוק: מרק אצות קוריאני — `miyeokguk`, world, Korean (also in `beef-soup`)
+- [x] ראסאם: מרק עגבניות ותמרינדי מדרום הודו — `rasam`, world, Indian
+- [x] באק קוט טה: מרק צלעות ותבלינים — `bak-kut-teh`, world, Malaysian
 - [ ] קאנה צ'ואה: מרק דג חמוץ וייטנאמי — `canh-chua`, world, Vietnamese
 - [ ] סונדובו ג'יגה: תבשיל טופו רך חריף — `sundubu-jjigae`, world, Korean
 - [ ] בולאלו: מרק עצם מח פיליפיני — `bulalo`, world, Filipino (also in `beef-soup`)
