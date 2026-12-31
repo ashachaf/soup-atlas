@@ -71,10 +71,10 @@ Four families built around one vegetable each. **Every soup in this section must
 - [x] מרק גזר מרוקאי בתבלינים — `moroccan-carrot-soup`, local, Moroccan
 
 ## מרק תירס — `corn-soup` (soup, shelf `veg`)
-- [ ] מרק תירס קרמי — `cream-of-corn-soup`, local, Israeli (reference)
-- [ ] סופה דה אלוטה: מרק תירס מקסיקני — `sopa-de-elote`, world, Mexican
-- [ ] צ'אודר תירס — `corn-chowder`, world, American
-- [ ] מרק תירס וביצה סיני — `chinese-corn-egg-drop-soup`, world, Chinese (also in `asian-soup`)
+- [x] מרק תירס קרמי — `cream-of-corn-soup`, local, Israeli (reference)
+- [x] סופה דה אלוטה: מרק תירס מקסיקני — `sopa-de-elote`, world, Mexican
+- [x] צ'אודר תירס — `corn-chowder`, world, American
+- [x] מרק תירס וביצה סיני — `chinese-corn-egg-drop-soup`, world, Chinese (also in `asian-soup`)
 
 ## Stocks and add-ons
 
@@ -82,7 +82,7 @@ Many add-ons come from what a soup on the site is served with (tortilla strips, 
 
 ### ציר — `stocks` (stock)
 The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock gets a tip naming 2–3 existing soups that use it.
-- [ ] ציר ירקות — `vegetable-stock`, local, Israeli (ingredient `vegetable-stock`; the vegetarian soups that use water or stock can mention it in a tip)
+- [x] ציר ירקות — `vegetable-stock`, local, Israeli (ingredient `vegetable-stock`; the vegetarian soups that use water or stock can mention it in a tip)
 - [ ] ציר ירקות קלוי כהה — `roasted-vegetable-stock`, local, Israeli (vegan; deep and brown, the kosher and vegetarian swap for beef stock in French onion soup and other dark soups; ingredient `roasted-vegetable-stock`, `subs` `vegetable-stock`)
 - [ ] ציר פטריות — `mushroom-stock`, local, Israeli (vegan; dried porcini or shiitake with onion and thyme; ingredient `mushroom-stock`, `subs` `vegetable-stock`; good for the mushroom and barley soups)
 - [ ] דאשי קומבו ושיטאקי: דאשי טבעוני — `kombu-shiitake-dashi`, world, Japanese (vegan; no bonito; ingredient `kombu-shiitake-dashi`, `subs` `dashi`; `seeAlso` dashi; for miso soup and udon without fish)

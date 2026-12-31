@@ -158,7 +158,7 @@
   "gochugaru": { "he": "גוצ'וגארו", "aliases": ["פתיתי צ'ילי קוריאניים"], "cat": "תבלינים", "subs": ["chili-flakes"] },
   "gochujang": { "he": "גוצ'וג'אנג", "aliases": ["משחת צ'ילי קוריאנית"], "cat": "מזווה" },
   "beer": { "he": "בירה", "aliases": ["בירה כהה", "לאגר"], "cat": "מזווה" },
-  "vegetable-stock": { "he": "ציר ירקות", "aliases": ["מרק ירקות צח"], "cat": "בסיסים", "subs": ["water"] },
+  "vegetable-stock": { "he": "ציר ירקות", "aliases": ["מרק ירקות צח"], "cat": "בסיסים", "subs": ["water"], "recipe": "vegetable-stock" },
   "kale": { "he": "קייל", "aliases": ["כרוב קייל", "כרוב מסולסל"], "cat": "ירקות", "subs": ["cabbage", "chard"] },
   "pasilla": { "he": "צ'ילי פסייה מיובש", "aliases": ["פסייה", "פסיה", "צ'ילי אנצ'ו"], "cat": "תבלינים", "subs": ["smoked-paprika"] },
   "pork": {"he": "בשר חזיר", "aliases": ["חזיר", "בטן חזיר", "צלעות חזיר", "שוק חזיר"], "cat": "בשר ועוף", "subs": ["beef", "chicken"]},
@@ -172,5 +172,7 @@
   "eggplant": {"he": "חציל", "aliases": ["חצילים"], "cat": "ירקות"},
   "green-beans": {"he": "שעועית ירוקה", "aliases": ["שעועית ארוכה"], "cat": "ירקות"},
   "fried-onion": {"he": "בצל מטוגן", "aliases": ["בצל פריך"], "cat": "מזווה"},
-  "sambal": {"he": "סמבל אולק", "aliases": ["סמבל"], "cat": "מזווה", "subs": ["schug"]}
+  "sambal": {"he": "סמבל אולק", "aliases": ["סמבל"], "cat": "מזווה", "subs": ["schug"]},
+  "poblano": {"he": "פלפל פובלאנו", "aliases": ["צ'ילי פובלאנו"], "cat": "ירקות", "subs": ["bell-pepper"]},
+  "bacon": {"he": "בייקון", "aliases": ["קותלי חזיר"], "cat": "בשר ועוף"}
 }
