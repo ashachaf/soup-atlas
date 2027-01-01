@@ -83,13 +83,13 @@ Many add-ons come from what a soup on the site is served with (tortilla strips, 
 ### ציר — `stocks` (stock)
 The vegetarian stocks are labelled `צמחוני` and `טבעוני`. Each stock gets a tip naming 2–3 existing soups that use it.
 - [x] ציר ירקות — `vegetable-stock`, local, Israeli (ingredient `vegetable-stock`; the vegetarian soups that use water or stock can mention it in a tip)
-- [ ] ציר ירקות קלוי כהה — `roasted-vegetable-stock`, local, Israeli (vegan; deep and brown, the kosher and vegetarian swap for beef stock in French onion soup and other dark soups; ingredient `roasted-vegetable-stock`, `subs` `vegetable-stock`)
-- [ ] ציר פטריות — `mushroom-stock`, local, Israeli (vegan; dried porcini or shiitake with onion and thyme; ingredient `mushroom-stock`, `subs` `vegetable-stock`; good for the mushroom and barley soups)
-- [ ] דאשי קומבו ושיטאקי: דאשי טבעוני — `kombu-shiitake-dashi`, world, Japanese (vegan; no bonito; ingredient `kombu-shiitake-dashi`, `subs` `dashi`; `seeAlso` dashi; for miso soup and udon without fish)
-- [ ] ציר דגים — `fish-stock`, local, Israeli (from white-fish heads and bones; ingredient `fish-stock`; for the fish soups below)
+- [x] ציר ירקות קלוי כהה — `roasted-vegetable-stock`, local, Israeli (vegan; deep and brown, the kosher and vegetarian swap for beef stock in French onion soup and other dark soups; ingredient `roasted-vegetable-stock`, `subs` `vegetable-stock`)
+- [x] ציר פטריות — `mushroom-stock`, local, Israeli (vegan; dried porcini or shiitake with onion and thyme; ingredient `mushroom-stock`, `subs` `vegetable-stock`; good for the mushroom and barley soups)
+- [x] דאשי קומבו ושיטאקי: דאשי טבעוני — `kombu-shiitake-dashi`, world, Japanese (vegan; no bonito; ingredient `kombu-shiitake-dashi`, `subs` `dashi`; `seeAlso` dashi; for miso soup and udon without fish)
+- [x] ציר דגים — `fish-stock`, local, Israeli (from white-fish heads and bones; ingredient `fish-stock`; for the fish soups below)
 
 ### תוספות למרק — `addons` (addon)
-- [ ] קרפלך: כיסוני בשר — `kreplach`, local, Ashkenazi (goes with chicken soup)
+- [x] קרפלך: כיסוני בשר — `kreplach`, local, Ashkenazi (goes with chicken soup)
 - [ ] קציצות עוף למרק — `chicken-meatballs`, local, Israeli (goes with chicken soup, vegetable soup and the Yemenite chicken soup; ingredient `ground-chicken`; `seeAlso` gondi, the Persian soup built on chicken dumplings)
 - [ ] שקדי מרק ביתיים — `mandlen`, local, Ashkenazi (goes with chicken and vegetable soups)
 - [ ] קרוטונים — `croutons`, world, French (goes with French onion, tomato, garlic and cream soups)
