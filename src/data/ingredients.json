@@ -186,5 +186,10 @@
   "asafoetida": {"he": "אסאפטידה", "aliases": ["הינג"], "cat": "תבלינים"},
   "dried-chili": {"he": "צ'ילי יבש", "aliases": ["פלפל חריף יבש"], "cat": "תבלינים", "subs": ["chili-flakes"]},
   "dang-gui": {"he": "שורש אנג'ליקה סינית", "aliases": ["דאנג גוויי", "dang gui"], "cat": "תבלינים"},
-  "oyster-sauce": {"he": "רוטב צדפות", "cat": "מזווה", "subs": ["soy-sauce"]}
+  "oyster-sauce": {"he": "רוטב צדפות", "cat": "מזווה", "subs": ["soy-sauce"]},
+  "roasted-vegetable-stock": {"he": "ציר ירקות קלוי", "aliases": ["ציר ירקות כהה"], "cat": "בסיסים", "subs": ["vegetable-stock"], "recipe": "roasted-vegetable-stock"},
+  "mushroom-stock": {"he": "ציר פטריות", "cat": "בסיסים", "subs": ["vegetable-stock"], "recipe": "mushroom-stock"},
+  "kombu-shiitake-dashi": {"he": "דאשי טבעוני", "aliases": ["דאשי קומבו ושיטאקי"], "cat": "בסיסים", "subs": ["dashi"], "recipe": "kombu-shiitake-dashi"},
+  "fish-stock": {"he": "ציר דגים", "aliases": ["מרק דגים צח"], "cat": "בסיסים", "recipe": "fish-stock"},
+  "fish-bones": {"he": "ראשים ועצמות דגים", "aliases": ["שלדי דגים", "ראשי דגים"], "cat": "בשר ועוף"}
 }
