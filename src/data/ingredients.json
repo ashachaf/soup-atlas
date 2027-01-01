@@ -191,5 +191,11 @@
   "mushroom-stock": {"he": "ציר פטריות", "cat": "בסיסים", "subs": ["vegetable-stock"], "recipe": "mushroom-stock"},
   "kombu-shiitake-dashi": {"he": "דאשי טבעוני", "aliases": ["דאשי קומבו ושיטאקי"], "cat": "בסיסים", "subs": ["dashi"], "recipe": "kombu-shiitake-dashi"},
   "fish-stock": {"he": "ציר דגים", "aliases": ["מרק דגים צח"], "cat": "בסיסים", "recipe": "fish-stock"},
-  "fish-bones": {"he": "ראשים ועצמות דגים", "aliases": ["שלדי דגים", "ראשי דגים"], "cat": "בשר ועוף"}
+  "fish-bones": {"he": "ראשים ועצמות דגים", "aliases": ["שלדי דגים", "ראשי דגים"], "cat": "בשר ועוף"},
+  "white-fish": {"he": "פילה דג לבן", "aliases": ["דג לבן", "דניס", "מושט", "לוקוס", "שפמנון"], "cat": "בשר ועוף"},
+  "pineapple": {"he": "אננס", "cat": "ירקות"},
+  "soft-tofu": {"he": "טופו רך", "aliases": ["טופו משי", "סילקן טופו", "סונדובו"], "cat": "מקרר", "subs": ["tofu"]},
+  "udon-noodles": {"he": "אטריות אודון", "aliases": ["אודון"], "cat": "מזווה"},
+  "aburaage": {"he": "כיסי טופו מטוגן (אבוראגה)", "aliases": ["אבורה אגה", "אינארי", "טופו מטוגן יפני"], "cat": "מקרר"},
+  "apple": {"he": "תפוח עץ", "aliases": ["תפוח"], "cat": "ירקות"}
 }

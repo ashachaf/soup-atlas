@@ -42,8 +42,8 @@ Write each one the way it's made in its home country, with pork, seafood or fish
 - [x] מיוקגוק: מרק אצות קוריאני — `miyeokguk`, world, Korean (also in `beef-soup`)
 - [x] ראסאם: מרק עגבניות ותמרינדי מדרום הודו — `rasam`, world, Indian
 - [x] באק קוט טה: מרק צלעות ותבלינים — `bak-kut-teh`, world, Malaysian
-- [ ] קאנה צ'ואה: מרק דג חמוץ וייטנאמי — `canh-chua`, world, Vietnamese
-- [ ] סונדובו ג'יגה: תבשיל טופו רך חריף — `sundubu-jjigae`, world, Korean
-- [ ] בולאלו: מרק עצם מח פיליפיני — `bulalo`, world, Filipino (also in `beef-soup`)
-- [ ] מרק אודון קיטסונה — `kitsune-udon`, world, Japanese
-- [ ] מוליגטוני: מרק עדשים וקארי אנגלו־הודי — `mulligatawny`, world, Indian (also in `lentil-soup`)
+- [x] קאנה צ'ואה: מרק דג חמוץ וייטנאמי — `canh-chua`, world, Vietnamese
+- [x] סונדובו ג'יגה: תבשיל טופו רך חריף — `sundubu-jjigae`, world, Korean
+- [x] בולאלו: מרק עצם מח פיליפיני — `bulalo`, world, Filipino (also in `beef-soup`)
+- [x] מרק אודון קיטסונה — `kitsune-udon`, world, Japanese
+- [x] מוליגטוני: מרק עדשים וקארי אנגלו־הודי — `mulligatawny`, world, Indian (also in `lentil-soup`)
