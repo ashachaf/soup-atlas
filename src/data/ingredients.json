@@ -55,7 +55,7 @@
   "rice": { "he": "אורז", "cat": "מזווה" },
   "thin-noodles": { "he": "אטריות דקות", "aliases": ["אטריות מרק", "אטריות ביצים", "לוקשן"], "cat": "מזווה" },
   "rice-noodles": { "he": "אטריות אורז", "cat": "מזווה" },
-  "soup-almonds": { "he": "שקדי מרק", "cat": "מזווה" },
+  "soup-almonds": { "he": "שקדי מרק", "cat": "מזווה", "recipe": "mandlen" },
   "soda-water": { "he": "סודה", "cat": "מזווה", "subs": ["water"] },
   "vinegar": { "he": "חומץ", "aliases": ["חומץ יין לבן"], "cat": "מזווה", "subs": ["lemon"] },
   "fish-sauce": { "he": "רוטב דגים", "cat": "מזווה" },
@@ -197,5 +197,6 @@
   "soft-tofu": {"he": "טופו רך", "aliases": ["טופו משי", "סילקן טופו", "סונדובו"], "cat": "מקרר", "subs": ["tofu"]},
   "udon-noodles": {"he": "אטריות אודון", "aliases": ["אודון"], "cat": "מזווה"},
   "aburaage": {"he": "כיסי טופו מטוגן (אבוראגה)", "aliases": ["אבורה אגה", "אינארי", "טופו מטוגן יפני"], "cat": "מקרר"},
-  "apple": {"he": "תפוח עץ", "aliases": ["תפוח"], "cat": "ירקות"}
+  "apple": {"he": "תפוח עץ", "aliases": ["תפוח"], "cat": "ירקות"},
+  "breadcrumbs": {"he": "פירורי לחם", "aliases": ["פנקו", "פירורי פנקו"], "cat": "מזווה", "subs": ["bread", "matzo-meal"]}
 }
